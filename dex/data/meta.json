@@ -1,0 +1,16 @@
+{
+ "build": "11.66",
+ "release": "rc Grass v2",
+ "statuses": [
+  "No listed source",
+  "Obtainable",
+  "Battle-only",
+  "Not implemented",
+  "Sketch only"
+ ],
+ "pokemon": 1187,
+ "moves": 934,
+ "items": 542,
+ "sigils": 313,
+ "areas": 115
+}
