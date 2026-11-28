@@ -58,9 +58,12 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .nav a { color: var(--text); font-size: 14px; padding: 14px 0; }
 .nav a:hover { color: var(--accent); text-decoration: none; }
 .header-download { font-size: 15px; font-weight: 500; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; }
+.header-links { display: flex; align-items: center; gap: 22px; }
+.header-dex { color: var(--text); font-size: 15px; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; }
+.header-dex:hover { color: var(--accent); text-decoration: none; }
 @media (min-width: 860px) {
   .nav { display: flex; }
-  .header-download { display: none; }
+  .header-download, .header-dex { display: none; }
 }
 
 /* ---------- Shared pieces ---------- */
