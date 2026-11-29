@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch your game - FANTASMA</title>
+<meta name="description" content="Turn your own Pokemon Emerald into FANTASMA in your browser. Your game is never uploaded. Patches only, no ROMs.">
+<link rel="canonical" href="https://fantasmaromhack.com/patch/">
+<meta name="theme-color" content="#0b0b12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FANTASMA">
+<meta property="og:title" content="Patch your game - FANTASMA">
+<meta property="og:description" content="Turn your own Pokemon Emerald into FANTASMA in your browser. Your game is never uploaded.">
+<meta property="og:url" content="https://fantasmaromhack.com/patch/">
+<meta property="og:image" content="https://fantasmaromhack.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css?v=4">
+</head>
+<body class="patch-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="../" aria-label="FANTASMA home">FANTASMA</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="../#play">Play</a>
+    <a href="../#sigils">Sigils</a>
+    <a href="../#features">Features</a>
+    <a href="../#how-to-play">How to play</a>
+    <a href="../#updates">Updates</a>
+    <a href="../dex/pokemon/">Don Dex</a>
+  </nav>
+  <span class="header-links">
+    <a class="header-dex" href="../dex/pokemon/">Don Dex</a>
+    <a class="header-download" href="https://github.com/BentleySB24/fantasma/releases">Download</a>
+  </span>
+</header>
+
+<main id="main">
+<section class="section patch">
+  <div class="text">
+    <p class="patch-kicker">Patcher</p>
+    <h1>Patch your game</h1>
+    <p class="sub">Turn your own copy of Pokemon Emerald into Fantasma Part I, <span id="rel-name">the latest patch</span>. It all happens in your browser. Your game is never uploaded.</p>
+  </div>
+
+  <div class="patch-box" id="box">
+    <ol class="patch-steps">
+      <li id="st-rom" data-state="now"><span class="n" aria-hidden="true">1</span><span><strong>Choose your Pokemon Emerald.</strong> The English (US) version, a .gba file.</span></li>
+      <li id="st-patch" data-state="later"><span class="n" aria-hidden="true">2</span><span><strong>Patch it.</strong> The patch downloads (<span id="rel-size">26</span> MB) and the result is checked.</span></li>
+      <li id="st-save" data-state="later"><span class="n" aria-hidden="true">3</span><span><strong>Save your game</strong> and open it in your emulator.</span></li>
+    </ol>
+    <input type="file" id="rom" class="visually-hidden" tabindex="-1" aria-hidden="true">
+    <p class="actions">
+      <a class="button" id="save" hidden>Save your game</a>
+      <button class="button" id="choose" type="button" disabled>Choose your Emerald ROM</button>
+    </p>
+    <p class="patch-drop fine" id="drop-hint" hidden>Or drop the file here.</p>
+    <progress id="progress" max="100" value="0" hidden></progress>
+    <p class="patch-msg" id="msg" role="status" aria-live="polite"></p>
+    <p class="fine" id="check" hidden></p>
+    <noscript><p class="patch-msg">The patcher needs JavaScript. You can also download the patch from <a href="https://github.com/BentleySB24/fantasma/releases">GitHub</a> and use any BPS patcher.</p></noscript>
+  </div>
+
+  <div class="text patch-notes">
+    <h2>Good to know</h2>
+    <p><strong>Which ROM.</strong> A clean, unchanged Pokemon Emerald, English (US), that you own. The patcher tells you if the one you pick is not right. Fantasma does not provide ROMs.</p>
+    <p><strong>Updating.</strong> Your save carries over: keep your save file and choose CONTINUE. Most emulators find a save by the game's file name, so give the new game the same name as your old one.</p>
+    <p><strong>On a phone.</strong> On iPhone the game goes to the Files app, in Downloads. On Android it goes to Downloads.</p>
+    <p><strong>Rather patch it yourself?</strong> The patch file is on <a href="https://github.com/BentleySB24/fantasma/releases">GitHub</a> and <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>, for any BPS patcher.</p>
+    <p><strong>Stuck?</strong> Ask on Instagram at <a href="https://www.instagram.com/fantasmaromhack">@fantasmaromhack</a> and I will help.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>FANTASMA, a free fan made Pokemon Emerald ROM hack by Don Duskull. Not affiliated with Nintendo, Game Freak, or The Pokemon Company. Patches only, no ROMs.</p>
+  <p class="footer-links">
+    <a href="../">Home</a>
+    <a href="https://github.com/BentleySB24/fantasma">GitHub</a>
+    <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>
+    <a href="https://www.instagram.com/fantasmaromhack">Instagram</a>
+  </p>
+</footer>
+<script src="bps.js?v=1"></script>
+<script src="patch.js?v=1"></script>
+</body>
+</html>
