@@ -342,3 +342,11 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .start-card h3 { font-size: 17px; font-weight: 500; margin-bottom: 6px; }
 .start-card p { font-size: 15px; }
 .start-note { margin-top: 18px !important; font-size: 15px; }
+
+/* ---------- Level caps page (caps/) ---------- */
+.caps-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.caps-table th { text-align: left; color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; padding: 0 0 10px; border-bottom: 1px solid var(--hair); }
+.caps-table th:last-child, .caps-table td:last-child { text-align: right; white-space: nowrap; padding-left: 16px; }
+.caps-table td { padding: 12px 0; border-bottom: 1px solid var(--hair); color: var(--text); vertical-align: top; }
+.caps-table td:last-child { color: var(--accent); font-weight: 500; font-variant-numeric: tabular-nums; }
+.caps-sub { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
