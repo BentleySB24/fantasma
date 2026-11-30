@@ -22,7 +22,7 @@
     archive: function () { return 'That is a packed file (.7z or .rar). Unpack it first, then choose the .gba file inside.'; },
     'not-gba': function () { return 'That does not look like a GBA game. Choose your Pokemon Emerald .gba file.'; },
     'other-game': function (r) { return 'That is ' + r.game + '. Fantasma needs Pokemon Emerald.'; },
-    'emerald-language': function (r) { return 'That is the ' + r.game + ' Pokemon Emerald. Fantasma needs the English (US) version.'; },
+    'emerald-language': function (r) { return 'That is the ' + r.game + ' Pokemon Emerald. Fantasma needs the English (USA/Europe) version.'; },
     already: function () { return 'That game is already Fantasma ' + rel.name + '. You can play it as it is.'; },
     'old-fantasma': function () { return 'That is an older or changed Fantasma. Choose your clean Pokemon Emerald instead. Your save works with the new version.'; },
     changed: function () { return 'That is English Pokemon Emerald, but it has been changed: a hack, a patched copy or a bad copy. You need a clean, unchanged one.'; }
