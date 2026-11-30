@@ -350,3 +350,8 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .caps-table td { padding: 12px 0; border-bottom: 1px solid var(--hair); color: var(--text); vertical-align: top; }
 .caps-table td:last-child { color: var(--accent); font-weight: 500; font-variant-numeric: tabular-nums; }
 .caps-sub { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
+
+/* ---------- Side jobs page (jobs/) ---------- */
+.jobs-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.job-where { color: var(--accent) !important; font-size: 13px !important; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+.job-tip { margin-top: 10px; font-size: 14px !important; color: var(--text) !important; border-left: 2px solid var(--accent); padding-left: 10px; }
