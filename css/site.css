@@ -289,3 +289,26 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .patch-box button.button.quiet { background: none; color: var(--accent); padding-left: 8px; padding-right: 8px; }
 .patch-box button.button.quiet:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .patch-box [hidden] { display: none !important; }
+
+/* ---------- Featured builds page (builds/), written by tools/builds/make_builds.py ---------- */
+.builds { padding-top: calc(var(--header-h) + 56px); }
+.builds h1 { font-size: clamp(34px, 9.6vw, 44px); line-height: 1.05; letter-spacing: -0.025em; }
+@media (min-width: 720px) { .builds h1 { font-size: clamp(48px, 5vw, 64px); } }
+.build-grid { max-width: 1200px; margin-left: auto; margin-right: auto; display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.section > .build-grid { margin-top: 48px; }
+.build { background: var(--bg-alt); border: 1px solid var(--hair); border-radius: 18px; padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 14px; }
+.build-mon { display: flex; align-items: center; gap: 14px; color: var(--text); }
+.build-mon:hover { text-decoration: none; }
+.build-mon:hover .build-name { color: var(--accent); }
+.build-mon .ic.mon { transform: scale(2); transform-origin: top left; margin: 0 32px 32px 0; }
+.build-name { display: block; font-size: 20px; font-weight: 500; }
+.build-types { display: flex; gap: 6px; margin-top: 4px; }
+.build-parts { margin: 0; display: grid; gap: 12px; }
+.build-parts > div { display: grid; grid-template-columns: 48px 1fr; gap: 10px; align-items: baseline; }
+.build-parts dt { color: var(--muted); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; }
+.build-parts dd { margin: 0; }
+.build-parts dd > a { font-weight: 500; }
+.build-item { display: inline-flex; align-items: center; gap: 2px; margin-left: -4px; }
+.build-item .ic.item { margin: 0; }
+.build-note { display: block; color: var(--muted); font-size: 15px; margin-top: 2px; }
+.build-from { display: block; color: var(--accent); font-size: 13px; margin-top: 4px; }
