@@ -300,7 +300,7 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .build-mon { display: flex; align-items: center; gap: 14px; color: var(--text); }
 .build-mon:hover { text-decoration: none; }
 .build-mon:hover .build-name { color: var(--accent); }
-.build-mon .ic.mon { transform: scale(2); transform-origin: top left; margin: 0 32px 32px 0; }
+.build-mon img { width: 128px; height: 128px; image-rendering: pixelated; flex: none; margin: -12px -8px -16px -12px; }
 .build-name { display: block; font-size: 20px; font-weight: 500; }
 .build-types { display: flex; gap: 6px; margin-top: 4px; }
 .build-parts { margin: 0; display: grid; gap: 12px; }
@@ -312,3 +312,5 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .build-item .ic.item { margin: 0; }
 .build-note { display: block; color: var(--muted); font-size: 15px; margin-top: 2px; }
 .build-from { display: block; color: var(--accent); font-size: 13px; margin-top: 4px; }
+.build-why { margin: auto 0 0; padding-top: 14px; border-top: 1px solid var(--hair); color: var(--text); font-size: 15px; text-wrap: pretty; }
+.build-why strong { font-weight: 500; color: var(--accent); }
