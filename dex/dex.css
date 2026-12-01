@@ -90,6 +90,7 @@ body.dex main { flex: 1 0 auto; padding: var(--dex-top) var(--pad-x) 64px; }
 .t-Stellar { background: #9fd6f0; } .t-Mystery { background: #9ebfb4; }
 .tag { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; line-height: 1.7; }
 .tag.on { color: var(--accent); border-color: rgba(178, 146, 255, 0.45); }
+.tag.ban { color: #ff8a8a; border-color: rgba(255, 138, 138, 0.45); }
 
 .detail { align-self: start; }
 @media (min-width: 960px) {

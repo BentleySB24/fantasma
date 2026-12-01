@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var PAGE = document.body.getAttribute('data-page');
-  var V = '1166e';
+  var V = '1166f';
   var BASE = document.body.getAttribute('data-base') || '../';
   var cache = {};
   function load(name) {
@@ -287,9 +287,9 @@
       var S = d[0], P = d[1];
       S.forEach(function (s) { s.q = fold(s.n + ' ' + s.d); });
       function detail(s) {
-        var html = '<div class="card"><div class="d-head"><div><h2>' + esc(s.n) + '</h2><div class="pills"><span class="tag' + (s.ss.length ? ' on' : '') + '">' + (s.ss.length ? 'Sigil in Part I' : 'No Sigil in Part I') + '</span></div></div></div>' +
+        var html = '<div class="card"><div class="d-head"><div><h2>' + esc(s.n) + '</h2><div class="pills">' + (s.bn ? '<span class="tag ban">Banned</span>' : '<span class="tag' + (s.ss.length ? ' on' : '') + '">' + (s.ss.length ? 'Sigil in Part I' : 'No Sigil in Part I') + '</span>') + '</div></div></div>' +
           '<p class="desc" style="margin-top:16px">' + esc(s.d) + '</p></div>';
-        html += '<div class="card"><h3>Where to get the Sigil</h3>' + (s.ss.length ? sources(s.ss) + '<p class="fine" style="margin-top:10px">A Sigil puts this ability on one Pokemon.</p>' : '<p class="none">No Sigil source in Part I.</p>') + '</div>';
+        html += '<div class="card"><h3>Where to get the Sigil</h3>' + (s.ss.length ? sources(s.ss) + '<p class="fine" style="margin-top:10px">A Sigil puts this ability on one Pokemon.</p>' : (s.bn ? '<p class="none">Banned. No Sigil for this ability exists in the game. Holding one, in the bag, the PC or on a Pokemon, is flagged as cheating.</p>' : '<p class="none">No Sigil source in Part I.</p>')) + '</div>';
         var hidden = {}; s.h.forEach(function (i) { hidden[i] = 1; });
         html += '<div class="card"><h3>Pokemon with it in Part I</h3>' + (s.u.length ? '<div class="chips">' + s.u.map(function (i) {
           var p = P[i];
@@ -302,12 +302,13 @@
         test: function (s) {
           var q = fold($('f-q').value), v = seg('f-avail');
           if (v === 'sigil' && !s.ss.length) return false;
+          if (v === 'banned' && !s.bn) return false;
           if (v === 'game' && !s.av) return false;
           if (q && s.q.indexOf(q) < 0) return false;
           return true;
         },
         row: function (s) {
-          return '<a class="row' + (s.ss.length ? '' : ' dim') + '" href="#' + esc(s.k) + '"><span class="ic glyph" aria-hidden="true">' + (s.ss.length ? '&#x25C6;' : '&#x25C7;') + '</span><span class="name">' + esc(s.n) + '<span class="sub2">' + esc(s.d) + '</span></span><span class="end">' + (s.ss.length ? '<span class="tag on">Sigil</span>' : '') + '</span></a>';
+          return '<a class="row' + (s.ss.length ? '' : ' dim') + '" href="#' + esc(s.k) + '"><span class="ic glyph" aria-hidden="true">' + (s.ss.length ? '&#x25C6;' : '&#x25C7;') + '</span><span class="name">' + esc(s.n) + '<span class="sub2">' + esc(s.d) + '</span></span><span class="end">' + (s.ss.length ? '<span class="tag on">Sigil</span>' : s.bn ? '<span class="tag ban">Banned</span>' : '') + '</span></a>';
         },
         detail: detail
       });
