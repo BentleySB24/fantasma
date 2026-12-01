@@ -355,3 +355,14 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .jobs-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
 .job-where { color: var(--accent) !important; font-size: 13px !important; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
 .job-tip { margin-top: 10px; font-size: 14px !important; color: var(--text) !important; border-left: 2px solid var(--accent); padding-left: 10px; }
+
+/* ---------- Builds page: Singles / Doubles sections ---------- */
+.builds > .start-toc { margin-top: 32px; }
+.build-head { max-width: 1200px; margin: 64px auto 0; font-size: clamp(26px, 6.4vw, 32px); scroll-margin-top: calc(var(--header-h) + 16px); }
+.build-lead { max-width: 1200px; margin: 10px auto 0; color: var(--muted); font-size: 16px; }
+.section > .build-head + .build-grid, .section > .build-lead + .build-grid { margin-top: 24px; }
+.pair-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); }
+.pair-mons { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 16px; }
+.pair-half { display: flex; flex-direction: column; gap: 12px; }
+.pair .build-parts > div { grid-template-columns: 62px 1fr; }
+.pair .build-from { margin-top: 8px; }
