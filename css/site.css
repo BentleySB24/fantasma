@@ -65,6 +65,25 @@ a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
   .nav { display: flex; }
   .header-download, .header-dex { display: none; }
 }
+/* Phones: the menu is a second row you swipe sideways, so every page is one tap away.
+   Not on the Don Dex pages, which hide this menu and put their own tab bar under the header. */
+@media (max-width: 859px) {
+  :root:has(body:not(.dex)) { --header-h: 100px; }
+  body:not(.dex) .site-header { flex-wrap: wrap; align-content: flex-start; }
+  body:not(.dex) .site-header .wordmark, body:not(.dex) .header-links { height: 56px; display: flex; align-items: center; }
+  body:not(.dex) .header-dex { display: none; }
+  body:not(.dex) .header-links { order: 2; margin-left: auto; }
+  body:not(.dex) .nav {
+    order: 3; display: flex; flex: 0 0 calc(100% + 2 * var(--pad-x)); height: 44px; align-items: center; gap: 24px;
+    margin: 0 calc(-1 * var(--pad-x)); padding: 0 var(--pad-x);
+    overflow-x: auto; scrollbar-width: none;
+    border-top: 1px solid var(--hair);
+  }
+  body:not(.dex) .nav::-webkit-scrollbar { display: none; }
+  body:not(.dex) .nav::after { content: ""; flex: 0 0 1px; }
+  body:not(.dex) .nav a { white-space: nowrap; padding: 10px 0; font-size: 15px; }
+  body:not(.dex) .nav a[aria-current="page"] { color: var(--accent); }
+}
 
 /* ---------- Shared pieces ---------- */
 h1, h2 { font-weight: 500; letter-spacing: -0.015em; text-wrap: balance; }
