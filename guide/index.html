@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battle guide - FANTASMA</title>
+<meta name="description" content="Help with the big story battles in Fantasma Part I, from the first Gym to the Champion. Hints and teams stay hidden until you ask.">
+<link rel="canonical" href="https://fantasmaromhack.com/guide/">
+<meta name="theme-color" content="#0b0b12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FANTASMA">
+<meta property="og:title" content="Battle guide - FANTASMA">
+<meta property="og:description" content="Stuck on a boss? Where it is, your level cap and what to bring, with hints you open only if you want them.">
+<meta property="og:url" content="https://fantasmaromhack.com/guide/">
+<meta property="og:image" content="https://fantasmaromhack.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css?v=11">
+<style>
+.guide-cards { grid-template-columns: 1fr; }
+.guide-card { scroll-margin-top: calc(var(--header-h) + 16px); }
+.guide-what { margin-bottom: 4px; }
+.guide-facts { display: grid; gap: 4px 14px; grid-template-columns: max-content 1fr; margin: 10px 0 4px; font-size: 15px; }
+.guide-facts div { display: contents; }
+.guide-facts dt { color: var(--muted); }
+.guide-facts dd { color: var(--text); margin: 0; }
+.guide-more { border-top: 1px solid var(--hair); margin-top: 12px; padding-top: 10px; }
+.guide-more summary { cursor: pointer; color: var(--accent); font-size: 15px; list-style: none; padding: 4px 0; }
+.guide-more summary::-webkit-details-marker { display: none; }
+.guide-more summary::before { content: "+"; display: inline-block; width: 1.1em; }
+.guide-more[open] summary::before { content: "\2212"; }
+.guide-more > p { margin-top: 8px; }
+.guide-who { margin-top: 10px; color: var(--text) !important; font-size: 14px !important; }
+.guide-team { list-style: none; padding: 0; margin: 4px 0 0; display: grid; gap: 2px 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); }
+.guide-team li { display: flex; align-items: center; gap: 6px; font-size: 15px; }
+.guide-team .lv { margin-left: auto; color: var(--muted); font-size: 13px; }
+.ic { width: 32px; height: 32px; flex: none; }
+.ic.mon { background: url(img/team-icons.png) no-repeat; image-rendering: pixelated; }
+.ic.glyph { display: inline-flex; align-items: center; justify-content: center; color: var(--muted); border: 1px dashed var(--hair); border-radius: 8px; width: 28px; height: 28px; margin: 2px; }
+.guide-note { font-size: 15px; }
+.guide-foot { max-width: var(--text-width); margin: 56px auto 0; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body class="guide-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="../" aria-label="FANTASMA home">FANTASMA</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="../#play">Play</a>
+    <a href="../#sigils">Sigils</a>
+    <a href="../#features">Features</a>
+    <a href="../start/">Start here</a>
+    <a href="../#updates">Updates</a>
+    <a href="../builds/">Builds</a>
+    <a href="./" aria-current="page">Battle guide</a>
+    <a href="../dex/pokemon/">Don Dex</a>
+  </nav>
+  <span class="header-links">
+    <a class="header-dex" href="../dex/pokemon/">Don Dex</a>
+    <a class="header-download" href="https://github.com/BentleySB24/fantasma/releases">Download</a>
+  </span>
+</header>
+
+<main id="main">
+<section class="section start">
+  <div class="text">
+    <p class="patch-kicker">Stuck on a boss?</p>
+    <h1>Battle guide</h1>
+    <p class="sub">The big story battles in Hoenn, from your first rival fight to the Champion, in about the order you meet them. Each card shows where the fight is, your <a href="../caps/">level cap</a> and what to bring. Hints and teams stay hidden until you open them.</p>
+    <p class="sub guide-note">Teams are for Vanilla. Unfair uses tougher teams.</p>
+  </div>
+
+  <nav class="start-toc" aria-label="On this page">
+    <a href="#start">The first badges</a>
+    <a href="#slateport">Slateport to Lavaridge</a>
+    <a href="#middle">Petalburg to Lilycove</a>
+    <a href="#hideouts">The hideouts and Mossdeep</a>
+    <a href="#league">Sootopolis to the League</a>
+  </nav>
+
+  <div class="start-body">
+    <section id="start">
+      <h2>The first badges</h2>
+      <div class="start-cards guide-cards">
+        <article class="start-card guide-card" id="route-103">
+          <p class="job-where">Level cap 14</p>
+          <h3>Route 103</h3>
+          <p class="guide-what">Your rival</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Water, Fighting, Ground</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Just one Litleo. It can trap you with Fire Spin and chip away, so hit it hard and end it fast.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Leo</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-480px -128px" aria-hidden="true"></span><span>Litleo</span><span class="lv">Lv. 7</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="rustboro-city-gym">
+          <p class="job-where">Level cap 14</p>
+          <h3>Rustboro City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Normal</dd></div>
+            <div><dt>Try</dt><dd>Fighting, Electric, Grass</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Ditto copies whatever you send out, so lead with something you would be happy to fight. Tauros lowers your Attack the moment it comes in.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Mira</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-96px -256px" aria-hidden="true"></span><span>Tauros</span><span class="lv">Lv. 13</span></li><li><span class="ic mon" style="background-position:-384px -128px" aria-hidden="true"></span><span>Lickitung</span><span class="lv">Lv. 13</span></li><li><span class="ic mon" style="background-position:-320px -32px" aria-hidden="true"></span><span>Ditto</span><span class="lv">Lv. 13</span></li><li><span class="ic mon" style="background-position:-384px -224px" aria-hidden="true"></span><span>Staryu</span><span class="lv">Lv. 13</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="rusturf-tunnel">
+          <p class="job-where">Level cap 20</p>
+          <h3>Rusturf Tunnel</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Ground</dd></div>
+            <div><dt>Try</dt><dd>Water, Grass, Ice</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Hippopotas starts a sandstorm that lasts the whole fight. Two of these have Sturdy and will hang on at 1 HP, so don&#x27;t count them out after one big hit.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Brock</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px -64px" aria-hidden="true"></span><span>Geodude</span><span class="lv">Lv. 15</span></li><li><span class="ic mon" style="background-position:-352px -192px" aria-hidden="true"></span><span>Rhyhorn</span><span class="lv">Lv. 15</span></li><li><span class="ic mon" style="background-position:-416px -96px" aria-hidden="true"></span><span>Hippopotas</span><span class="lv">Lv. 15</span></li><li><span class="ic mon" style="background-position:-32px -192px" aria-hidden="true"></span><span>Onix</span><span class="lv">Lv. 15</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="granite-cave">
+          <p class="job-where">Level cap 20</p>
+          <h3>Granite Cave</h3>
+          <p class="guide-what">A stranger in the deep cave</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Rock</dd></div>
+            <div><dt>Try</dt><dd>Fighting, Ground, Electric</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Relicanth and Cranidos both know Head Smash, which hits very hard. Ground moves miss Skarmory, so keep a Fire or Electric move ready for it.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">???</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-192px -160px" aria-hidden="true"></span><span>Mawile</span><span class="lv">Lv. 15</span></li><li><span class="ic mon" style="background-position:-288px -192px" aria-hidden="true"></span><span>Relicanth</span><span class="lv">Lv. 16</span></li><li><span class="ic mon" style="background-position:-224px -224px" aria-hidden="true"></span><span>Skarmory</span><span class="lv">Lv. 17</span></li><li><span class="ic mon" style="background-position:-192px -32px" aria-hidden="true"></span><span>Cranidos</span><span class="lv">Lv. 16</span></li><li><span class="ic mon" style="background-position:-416px -128px" aria-hidden="true"></span><span>Lileep</span><span class="lv">Lv. 16</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="dewford-town-gym">
+          <p class="job-where">Level cap 20</p>
+          <h3>Dewford Town Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Fairy, Fighting, Flying</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Sneasel&#x27;s Ice Shard always goes first. Miltank shrugs off Fire and Ice moves, and Heracross gets stronger if you burn or poison it.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Nero</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-320px -224px" aria-hidden="true"></span><span>Sneasel</span><span class="lv">Lv. 17</span></li><li><span class="ic mon" style="background-position:-32px -96px" aria-hidden="true"></span><span>Gligar</span><span class="lv">Lv. 19</span></li><li><span class="ic mon" style="background-position:-352px -160px" aria-hidden="true"></span><span>Miltank</span><span class="lv">Lv. 19</span></li><li><span class="ic mon" style="background-position:-384px -96px" aria-hidden="true"></span><span>Heracross</span><span class="lv">Lv. 19</span></li></ul></details>
+        </article>
+      </div>
+    </section>
+    <section id="slateport">
+      <h2>Slateport to Lavaridge</h2>
+      <div class="start-cards guide-cards">
+        <article class="start-card guide-card" id="slateport-city-docks">
+          <p class="job-where">Level cap 26</p>
+          <h3>Slateport City docks</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Water</dd></div>
+            <div><dt>Try</dt><dd>Electric, Grass, Rock</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Tentacool makes it rain as soon as it comes out, and rain powers up every Water move on her team. Gyarados lowers your Attack when it arrives.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Misty</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-128px -256px" aria-hidden="true"></span><span>Tentacool</span><span class="lv">Lv. 19</span></li><li><span class="ic mon" style="background-position:-256px -96px" aria-hidden="true"></span><span>Gyarados</span><span class="lv">Lv. 20</span></li><li><span class="ic mon" style="background-position:-64px -32px" aria-hidden="true"></span><span>Cloyster</span><span class="lv">Lv. 19</span></li><li><span class="ic mon" style="background-position:-352px -224px" aria-hidden="true"></span><span>Starmie</span><span class="lv">Lv. 19</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="oceanic-museum">
+          <p class="job-where">Level cap 26</p>
+          <h3>Oceanic Museum</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Two battles</dd></div>
+            <div><dt>Team</dt><dd>Mostly Water</dd></div>
+            <div><dt>Try</dt><dd>Electric, Grass, Fighting</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Carvanha hurts you every time you touch it, and the first one holds a Rocky Helmet too. Special moves don&#x27;t touch, so they keep you safe.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Grunt</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px 0px" aria-hidden="true"></span><span>Carvanha</span><span class="lv">Lv. 22</span></li></ul><p class="guide-who">Grunt</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-128px -288px" aria-hidden="true"></span><span>Zubat</span><span class="lv">Lv. 22</span></li><li><span class="ic mon" style="background-position:-448px 0px" aria-hidden="true"></span><span>Carvanha</span><span class="lv">Lv. 23</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="mauville-city-gym">
+          <p class="job-where">Level cap 26</p>
+          <h3>Mauville City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Electric</dd></div>
+            <div><dt>Try</dt><dd>Ghost, Dark, Fire</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Shedinja only takes damage from super effective hits: Fire, Flying, Rock, Ghost or Dark. Sableye&#x27;s moves go first, so expect a burn early. Ground moves pass right over Rotom.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Fortuna</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-160px -160px" aria-hidden="true"></span><span>Manectric</span><span class="lv">Lv. 26</span></li><li><span class="ic mon" style="background-position:-128px -224px" aria-hidden="true"></span><span>Shedinja</span><span class="lv">Lv. 25</span></li><li><span class="ic mon" style="background-position:-480px -192px" aria-hidden="true"></span><span>Sableye</span><span class="lv">Lv. 25</span></li><li><span class="ic mon" style="background-position:-416px -160px" aria-hidden="true"></span><span>Minun</span><span class="lv">Lv. 25</span></li><li><span class="ic mon" style="background-position:-416px -192px" aria-hidden="true"></span><span>Rotom</span><span class="lv">Lv. 25</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="mauville-game-corner-back-room">
+          <p class="job-where">Level cap 32</p>
+          <h3>Mauville Game Corner, back room</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Two battles</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Rock, Ground</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Torkoal brings out the sun, which makes Fire moves stronger and Water moves weaker. Rock moves hit most of both teams and the sun doesn&#x27;t change them.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Grunt</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-288px -160px" aria-hidden="true"></span><span>Mightyena</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:-64px -96px" aria-hidden="true"></span><span>Golbat</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:0px -128px" aria-hidden="true"></span><span>Houndoom</span><span class="lv">Lv. 23</span></li></ul><p class="guide-who">Grunt</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-64px -96px" aria-hidden="true"></span><span>Golbat</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:-288px -160px" aria-hidden="true"></span><span>Mightyena</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 23</span></li><li><span class="ic mon" style="background-position:-224px 0px" aria-hidden="true"></span><span>Armarouge</span><span class="lv">Lv. 23</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="new-mauville">
+          <p class="job-where">Level cap 32</p>
+          <h3>New Mauville</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Electric</dd></div>
+            <div><dt>Try</dt><dd>Ground, Grass, Water</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Ground moves hit all six. Don&#x27;t use Electric moves here: two of them heal when you do. They use Volt Switch a lot, so the Pokemon in front of you will keep changing.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Lt. Surge</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-160px -128px" aria-hidden="true"></span><span>Jolteon</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:-160px -160px" aria-hidden="true"></span><span>Manectric</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:-352px -128px" aria-hidden="true"></span><span>Lanturn</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:-416px -224px" aria-hidden="true"></span><span>Stunfisk</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:-224px -192px" aria-hidden="true"></span><span>Raichu</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:0px -64px" aria-hidden="true"></span><span>Elekid</span><span class="lv">Lv. 27</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="route-111-the-family-house">
+          <p class="job-where">Level cap 32</p>
+          <h3>Route 111, the family house</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Four battles, one after another</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Ice, Flying, Psychic</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>You fight the whole family, one after another. Save your best Pokemon for the last trainer. Her Meditite hits much harder than it looks.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Tullio</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px -224px" aria-hidden="true"></span><span>Sudowoodo</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:-352px -32px" aria-hidden="true"></span><span>Donphan</span><span class="lv">Lv. 29</span></li></ul><p class="guide-who">Renata</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-384px -192px" aria-hidden="true"></span><span>Roserade</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:-320px 0px" aria-hidden="true"></span><span>Bayleef</span><span class="lv">Lv. 29</span></li></ul><p class="guide-who">Nina</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-256px 0px" aria-hidden="true"></span><span>Azumarill</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:-352px 0px" aria-hidden="true"></span><span>Breloom</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:-160px -160px" aria-hidden="true"></span><span>Manectric</span><span class="lv">Lv. 29</span></li></ul><p class="guide-who">Assunta</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px -224px" aria-hidden="true"></span><span>Sudowoodo</span><span class="lv">Lv. 28</span></li><li><span class="ic mon" style="background-position:-416px -128px" aria-hidden="true"></span><span>Lileep</span><span class="lv">Lv. 28</span></li><li><span class="ic mon" style="background-position:-480px -96px" aria-hidden="true"></span><span>Hitmonchan</span><span class="lv">Lv. 28</span></li><li><span class="ic mon" style="background-position:-224px -160px" aria-hidden="true"></span><span>Meditite</span><span class="lv">Lv. 29</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="mt-chimney-summit">
+          <p class="job-where">Level cap 32</p>
+          <h3>Mt. Chimney summit</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Two battles</dd></div>
+            <div><dt>Team</dt><dd>Mostly Fire</dd></div>
+            <div><dt>Try</dt><dd>Ground, Rock, Water</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>The sun is out from the first turn in both fights. Numel can stack Special Defense fast, so knock it out early. The leader&#x27;s second Numel holds a Life Orb and hits much harder than the first.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Admin</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:0px -128px" aria-hidden="true"></span><span>Houndoom</span><span class="lv">Lv. 28</span></li><li><span class="ic mon" style="background-position:-288px -160px" aria-hidden="true"></span><span>Mightyena</span><span class="lv">Lv. 29</span></li><li><span class="ic mon" style="background-position:0px -192px" aria-hidden="true"></span><span>Numel</span><span class="lv">Lv. 30</span></li><li><span class="ic mon" style="background-position:-64px -96px" aria-hidden="true"></span><span>Golbat</span><span class="lv">Lv. 30</span></li></ul><p class="guide-who">Maxie</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 30</span></li><li><span class="ic mon" style="background-position:-288px -160px" aria-hidden="true"></span><span>Mightyena</span><span class="lv">Lv. 25</span></li><li><span class="ic mon" style="background-position:-64px -96px" aria-hidden="true"></span><span>Golbat</span><span class="lv">Lv. 26</span></li><li><span class="ic mon" style="background-position:0px -192px" aria-hidden="true"></span><span>Numel</span><span class="lv">Lv. 27</span></li><li><span class="ic mon" style="background-position:0px -192px" aria-hidden="true"></span><span>Numel</span><span class="lv">Lv. 31</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="lavaridge-town-gym">
+          <p class="job-where">Level cap 32</p>
+          <h3>Lavaridge Town Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Ground, Water, Rock</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Only two of her six are Fire types. Torkoal brings sun, Rampardos sets rocks on your side, and Luxray lowers your Attack. Drifloon gets very fast once it eats its berry.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Lucia</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-32px -160px" aria-hidden="true"></span><span>Luxray</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:-256px -64px" aria-hidden="true"></span><span>Gabite</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:-448px -32px" aria-hidden="true"></span><span>Drifloon</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:-256px -192px" aria-hidden="true"></span><span>Rampardos</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:0px -128px" aria-hidden="true"></span><span>Houndoom</span><span class="lv">Lv. 32</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="lavaridge-herb-shop">
+          <p class="job-where">Level cap 36</p>
+          <h3>Lavaridge Herb Shop</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Grass</dd></div>
+            <div><dt>Try</dt><dd>Fire, Ice, Flying</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>The sun is up from the start, so most of her team moves first. Vileplume can put you to sleep. Fire and Flying moves tear through this team.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Erika</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-256px -256px" aria-hidden="true"></span><span>Tropius</span><span class="lv">Lv. 34</span></li><li><span class="ic mon" style="background-position:-64px -256px" aria-hidden="true"></span><span>Tangrowth</span><span class="lv">Lv. 34</span></li><li><span class="ic mon" style="background-position:-416px -256px" aria-hidden="true"></span><span>Vileplume</span><span class="lv">Lv. 34</span></li><li><span class="ic mon" style="background-position:-448px -128px" aria-hidden="true"></span><span>Lilligant</span><span class="lv">Lv. 34</span></li><li><span class="ic mon" style="background-position:-384px -256px" aria-hidden="true"></span><span>Victreebel</span><span class="lv">Lv. 32</span></li><li><span class="ic mon" style="background-position:-384px -192px" aria-hidden="true"></span><span>Roserade</span><span class="lv">Lv. 34</span></li></ul></details>
+        </article>
+      </div>
+    </section>
+    <section id="middle">
+      <h2>Petalburg to Lilycove</h2>
+      <div class="start-cards guide-cards">
+        <article class="start-card guide-card" id="petalburg-city-gym">
+          <p class="job-where">Level cap 36</p>
+          <h3>Petalburg City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Water, Ice, Ground</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Six Pokemon, six different types, so bring a mix. If you touch Cofagrigus, your Pokemon&#x27;s ability turns into Mummy. Krokorok lowers your Attack when it comes in.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Pietro</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-96px -32px" aria-hidden="true"></span><span>Cofagrigus</span><span class="lv">Lv. 36</span></li><li><span class="ic mon" style="background-position:-288px -32px" aria-hidden="true"></span><span>Darmanitan</span><span class="lv">Lv. 36</span></li><li><span class="ic mon" style="background-position:-224px -96px" aria-hidden="true"></span><span>Gurdurr</span><span class="lv">Lv. 36</span></li><li><span class="ic mon" style="background-position:-160px -224px" aria-hidden="true"></span><span>Sigilyph</span><span class="lv">Lv. 36</span></li><li><span class="ic mon" style="background-position:-96px -64px" aria-hidden="true"></span><span>Excadrill</span><span class="lv">Lv. 36</span></li><li><span class="ic mon" style="background-position:-288px -128px" aria-hidden="true"></span><span>Krokorok</span><span class="lv">Lv. 36</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="fortree-city">
+          <p class="job-where">Level cap 42</p>
+          <h3>Fortree City</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Poison</dd></div>
+            <div><dt>Try</dt><dd>Psychic, Electric, Ground</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>A Poison team. Ground moves hit three of the five, but Weezing and Crobat float over them. Crobat&#x27;s Toxic can poison even Steel types.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Koga</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-160px -256px" aria-hidden="true"></span><span>Tentacruel</span><span class="lv">Lv. 38</span></li><li><span class="ic mon" style="background-position:-32px -288px" aria-hidden="true"></span><span>Weezing</span><span class="lv">Lv. 38</span></li><li><span class="ic mon" style="background-position:-416px -32px" aria-hidden="true"></span><span>Drapion</span><span class="lv">Lv. 40</span></li><li><span class="ic mon" style="background-position:-416px -64px" aria-hidden="true"></span><span>Gengar</span><span class="lv">Lv. 38</span></li><li><span class="ic mon" style="background-position:-256px -32px" aria-hidden="true"></span><span>Crobat</span><span class="lv">Lv. 40</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="fortree-city-gym">
+          <p class="job-where">Level cap 42</p>
+          <h3>Fortree City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Electric, Rock, Fairy</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Only three of the six are Flying types. Talonflame&#x27;s Brave Bird always goes first while it has full HP. Greninja changes its type to match each move it uses.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Ombra</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-320px -96px" aria-hidden="true"></span><span>Hawlucha</span><span class="lv">Lv. 42</span></li><li><span class="ic mon" style="background-position:0px -256px" aria-hidden="true"></span><span>Sylveon</span><span class="lv">Lv. 42</span></li><li><span class="ic mon" style="background-position:-320px -256px" aria-hidden="true"></span><span>Tyrantrum</span><span class="lv">Lv. 42</span></li><li><span class="ic mon" style="background-position:-32px -256px" aria-hidden="true"></span><span>Talonflame</span><span class="lv">Lv. 42</span></li><li><span class="ic mon" style="background-position:-160px -96px" aria-hidden="true"></span><span>Greninja</span><span class="lv">Lv. 42</span></li><li><span class="ic mon" style="background-position:-448px -256px" aria-hidden="true"></span><span>Vivillon</span><span class="lv">Lv. 42</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="lilycove-city">
+          <p class="job-where">Level cap 48</p>
+          <h3>Lilycove City</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Psychic</dd></div>
+            <div><dt>Try</dt><dd>Ghost, Dark, Bug</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Bronzong can set Trick Room, which lets slow Pokemon move first for a few turns. Espeon bounces status moves back at you. Dark and Ghost moves hit most of this team.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Sabrina</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-384px 0px" aria-hidden="true"></span><span>Bronzong</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-256px -224px" aria-hidden="true"></span><span>Slowbro</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-160px -224px" aria-hidden="true"></span><span>Sigilyph</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-64px 0px" aria-hidden="true"></span><span>Alakazam</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-288px -64px" aria-hidden="true"></span><span>Gallade</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-64px -64px" aria-hidden="true"></span><span>Espeon</span><span class="lv">Lv. 46</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="lilycove-city-a-big-house">
+          <p class="job-where">Level cap 48</p>
+          <h3>Lilycove City, a big house</h3>
+          <p class="guide-what">A rich collector</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Dark, Electric, Grass</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>His Ditto copies your lead and then moves first with a Choice Scarf. Milotic holds a Flame Orb, and it gets tougher once it is burned.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">A rich collector</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-320px -160px" aria-hidden="true"></span><span>Milotic</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-192px -64px" aria-hidden="true"></span><span>Flygon</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-352px -64px" aria-hidden="true"></span><span>Gardevoir</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-288px -224px" aria-hidden="true"></span><span>Slowking</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-64px -224px" aria-hidden="true"></span><span>Scizor</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-320px -32px" aria-hidden="true"></span><span>Ditto</span><span class="lv">Lv. 42</span></li></ul></details>
+        </article>
+      </div>
+    </section>
+    <section id="hideouts">
+      <h2>The hideouts and Mossdeep</h2>
+      <div class="start-cards guide-cards">
+        <article class="start-card guide-card" id="aqua-hideout">
+          <p class="job-where">Level cap 50</p>
+          <h3>Aqua Hideout</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Two battles</dd></div>
+            <div><dt>Team</dt><dd>Mostly Water</dd></div>
+            <div><dt>Try</dt><dd>Grass, Electric, Rock</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Rain stays up for most of both fights, so their Swift Swim Pokemon will move first. Grass and Electric moves work well, but Manectric pulls every Electric move toward itself.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Undertow</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-128px -192px" aria-hidden="true"></span><span>Politoed</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-96px -224px" aria-hidden="true"></span><span>Seismitoad</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:-160px -160px" aria-hidden="true"></span><span>Manectric</span><span class="lv">Lv. 46</span></li></ul><p class="guide-who">Archie</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-64px -192px" aria-hidden="true"></span><span>Pelipper</span><span class="lv">Lv. 44</span></li><li><span class="ic mon" style="background-position:-64px -288px" aria-hidden="true"></span><span>Whiscash</span><span class="lv">Lv. 44</span></li><li><span class="ic mon" style="background-position:-224px -128px" aria-hidden="true"></span><span>Kingdra</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:0px -288px" aria-hidden="true"></span><span>Walrein</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-224px -32px" aria-hidden="true"></span><span>Crawdaunt</span><span class="lv">Lv. 47</span></li><li><span class="ic mon" style="background-position:-256px -96px" aria-hidden="true"></span><span>Gyarados</span><span class="lv">Lv. 48</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="magma-hideout">
+          <p class="job-where">Level cap 50</p>
+          <h3>Magma Hideout</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Two battles</dd></div>
+            <div><dt>Team</dt><dd>Mostly Fire</dd></div>
+            <div><dt>Try</dt><dd>Ground, Rock, Water</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Sun again. In sun, Solar Beam fires in one turn, so the first trainer&#x27;s Grass types hit hard right away. The leader&#x27;s Flareon gets stronger once its own orb poisons it.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Cinderwake</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-224px -256px" aria-hidden="true"></span><span>Torkoal</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:-352px -256px" aria-hidden="true"></span><span>Venusaur</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:-128px -64px" aria-hidden="true"></span><span>Exeggutor</span><span class="lv">Lv. 44</span></li></ul><p class="guide-who">Maxie</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-64px -160px" aria-hidden="true"></span><span>Magcargo</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:-288px -160px" aria-hidden="true"></span><span>Mightyena</span><span class="lv">Lv. 44</span></li><li><span class="ic mon" style="background-position:-352px -32px" aria-hidden="true"></span><span>Donphan</span><span class="lv">Lv. 45</span></li><li><span class="ic mon" style="background-position:-192px -224px" aria-hidden="true"></span><span>Simisear</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-160px -64px" aria-hidden="true"></span><span>Flareon</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-416px 0px" aria-hidden="true"></span><span>Camerupt</span><span class="lv">Lv. 49</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="mossdeep-space-center">
+          <p class="job-where">Level cap 50</p>
+          <h3>Mossdeep Space Center</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Water, Fire, Ghost</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>A heavy team of Steel and Rock. Skarmory hurts you when you touch it, and Claydol puts up Reflect. Metagross and Aggron hit very hard.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Steven</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-224px -224px" aria-hidden="true"></span><span>Skarmory</span><span class="lv">Lv. 46</span></li><li><span class="ic mon" style="background-position:-256px -160px" aria-hidden="true"></span><span>Metagross</span><span class="lv">Lv. 50</span></li><li><span class="ic mon" style="background-position:-192px 0px" aria-hidden="true"></span><span>Armaldo</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-160px -32px" aria-hidden="true"></span><span>Cradily</span><span class="lv">Lv. 48</span></li><li><span class="ic mon" style="background-position:-32px -32px" aria-hidden="true"></span><span>Claydol</span><span class="lv">Lv. 49</span></li><li><span class="ic mon" style="background-position:-32px 0px" aria-hidden="true"></span><span>Aggron</span><span class="lv">Lv. 50</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="mossdeep-city-gym">
+          <p class="job-where">Level cap 52</p>
+          <h3>Mossdeep City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Flying, Rock, Psychic</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Two Pokemon at a time, and two of them open with Fake Out. Lurantis has a Choice Scarf and gets stronger when its stats are lowered. Mimikyu&#x27;s disguise takes your first hit for free.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Mona &amp; Lia</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-128px -128px" aria-hidden="true"></span><span>Incineroar</span><span class="lv">Lv. 52</span></li><li><span class="ic mon" style="background-position:0px -160px" aria-hidden="true"></span><span>Lurantis</span><span class="lv">Lv. 52</span></li><li><span class="ic mon" style="background-position:-96px -96px" aria-hidden="true"></span><span>Golisopod</span><span class="lv">Lv. 52</span></li><li><span class="ic mon" style="background-position:-256px -128px" aria-hidden="true"></span><span>Kommo-o</span><span class="lv">Lv. 52</span></li><li><span class="ic mon" style="background-position:-32px -224px" aria-hidden="true"></span><span>Salazzle</span><span class="lv">Lv. 52</span></li><li><span class="ic mon" style="background-position:-384px -160px" aria-hidden="true"></span><span>Mimikyu</span><span class="lv">Lv. 52</span></li></ul></details>
+        </article>
+      </div>
+    </section>
+    <section id="league">
+      <h2>Sootopolis to the League</h2>
+      <div class="start-cards guide-cards">
+        <article class="start-card guide-card" id="mt-chimney-summit-again">
+          <p class="job-where">Level cap 56</p>
+          <h3>Mt. Chimney summit, again</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Fire</dd></div>
+            <div><dt>Try</dt><dd>Ground, Rock, Water</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Sun from the first turn and a lot of Will-O-Wisp, so your physical attackers may get burned. Water and Rock moves hit most of this team, but Venusaur and Chandelure need something else.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Blaine</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-480px -160px" aria-hidden="true"></span><span>Ninetales</span><span class="lv">Lv. 54</span></li><li><span class="ic mon" style="background-position:-128px 0px" aria-hidden="true"></span><span>Arcanine</span><span class="lv">Lv. 54</span></li><li><span class="ic mon" style="background-position:-352px -256px" aria-hidden="true"></span><span>Venusaur</span><span class="lv">Lv. 54</span></li><li><span class="ic mon" style="background-position:0px -128px" aria-hidden="true"></span><span>Houndoom</span><span class="lv">Lv. 54</span></li><li><span class="ic mon" style="background-position:-96px -160px" aria-hidden="true"></span><span>Magmortar</span><span class="lv">Lv. 54</span></li><li><span class="ic mon" style="background-position:-480px 0px" aria-hidden="true"></span><span>Chandelure</span><span class="lv">Lv. 54</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="sootopolis-city-gym">
+          <p class="job-where">Level cap 56</p>
+          <h3>Sootopolis City Gym</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Ground, Ghost, Fire</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>No single type to aim at. Grimmsnarl puts up both screens right away, and Gengar can Mega Evolve. If you touch Aegislash while it shields, your Attack drops.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Spettro</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-128px -32px" aria-hidden="true"></span><span>Corviknight</span><span class="lv">Lv. 56</span></li><li><span class="ic mon" style="background-position:-416px -64px" aria-hidden="true"></span><span>Gengar</span><span class="lv">Lv. 56</span></li><li><span class="ic mon" style="background-position:0px -32px" aria-hidden="true"></span><span>Cinderace</span><span class="lv">Lv. 56</span></li><li><span class="ic mon" style="background-position:-192px -96px" aria-hidden="true"></span><span>Grimmsnarl</span><span class="lv">Lv. 56</span></li><li><span class="ic mon" style="background-position:-288px -96px" aria-hidden="true"></span><span>Hatterene</span><span class="lv">Lv. 56</span></li><li><span class="ic mon" style="background-position:0px 0px" aria-hidden="true"></span><span>Aegislash</span><span class="lv">Lv. 56</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="jagged-pass-the-hideout-entrance">
+          <p class="job-where">Level cap 60</p>
+          <h3>Jagged Pass, the hideout entrance</h3>
+          <p class="guide-what">A stranger blocks the way</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mostly Ground</dd></div>
+            <div><dt>Try</dt><dd>Water, Ice, Grass</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Sand all fight, plus Stealth Rock. Almost every Pokemon here knows Earthquake, so a Flying type or a floating Pokemon is a big help. Water and Ice moves hit most of this team.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">???</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px -96px" aria-hidden="true"></span><span>Hippowdon</span><span class="lv">Lv. 58</span></li><li><span class="ic mon" style="background-position:-320px -128px" aria-hidden="true"></span><span>Krookodile</span><span class="lv">Lv. 58</span></li><li><span class="ic mon" style="background-position:-320px -64px" aria-hidden="true"></span><span>Garchomp</span><span class="lv">Lv. 58</span></li><li><span class="ic mon" style="background-position:-96px -64px" aria-hidden="true"></span><span>Excadrill</span><span class="lv">Lv. 58</span></li><li><span class="ic mon" style="background-position:-448px -160px" aria-hidden="true"></span><span>Nidoking</span><span class="lv">Lv. 58</span></li><li><span class="ic mon" style="background-position:-128px -160px" aria-hidden="true"></span><span>Mamoswine</span><span class="lv">Lv. 58</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="victory-road">
+          <p class="job-where">Level cap 65</p>
+          <h3>Victory Road</h3>
+          <p class="guide-what">Your rival</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Ground, Water, Fighting</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Ninetales brings sun, and three of them know Will-O-Wisp. Persian opens with Fake Out. Gholdengo blocks your status moves.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Leo</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-96px -192px" aria-hidden="true"></span><span>Persian</span><span class="lv">Lv. 61</span></li><li><span class="ic mon" style="background-position:-224px -64px" aria-hidden="true"></span><span>Furfrou</span><span class="lv">Lv. 61</span></li><li><span class="ic mon" style="background-position:-160px -192px" aria-hidden="true"></span><span>Polteageist</span><span class="lv">Lv. 61</span></li><li><span class="ic mon" style="background-position:-480px -160px" aria-hidden="true"></span><span>Ninetales</span><span class="lv">Lv. 62</span></li><li><span class="ic mon" style="background-position:-480px -64px" aria-hidden="true"></span><span>Gholdengo</span><span class="lv">Lv. 62</span></li><li><span class="ic mon" style="background-position:-192px -192px" aria-hidden="true"></span><span>Pyroar</span><span class="lv">Lv. 63</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="pokemon-league-room-1">
+          <p class="job-where">Level cap 65</p>
+          <h3>Pokemon League, room 1</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle against two trainers</dd></div>
+            <div><dt>Team</dt><dd>Mostly Rock</dd></div>
+            <div><dt>Try</dt><dd>Water, Fighting, Grass</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Runerigus can set Trick Room. Don&#x27;t hit Gigalith with a super effective move unless it will knock it out: its Weakness Policy sharply raises its attacks.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Roccia</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-448px -192px" aria-hidden="true"></span><span>Runerigus</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-288px -256px" aria-hidden="true"></span><span>Tyranitar</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:0px -96px" aria-hidden="true"></span><span>Gigalith</span><span class="lv">Lv. 65</span></li></ul><p class="guide-who">Second trainer</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-160px -32px" aria-hidden="true"></span><span>Cradily</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-32px 0px" aria-hidden="true"></span><span>Aggron</span><span class="lv">Lv. 65</span></li><li><span class="ic glyph" aria-hidden="true">?</span><span>???</span><span class="lv">Lv. 65</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="pokemon-league-room-2">
+          <p class="job-where">Level cap 65</p>
+          <h3>Pokemon League, room 2</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle against two trainers</dd></div>
+            <div><dt>Team</dt><dd>Mostly Dragon</dd></div>
+            <div><dt>Try</dt><dd>Ice, Dragon, Fairy</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Dragons that use Dragon Dance, so Ice and Fairy moves work best. Dragonite takes half damage from the first hit while its HP is full.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Drago</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-384px -32px" aria-hidden="true"></span><span>Dragonite</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:0px -224px" aria-hidden="true"></span><span>Salamence</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-160px 0px" aria-hidden="true"></span><span>Archaludon</span><span class="lv">Lv. 65</span></li></ul><p class="guide-who">Second trainer</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-192px -64px" aria-hidden="true"></span><span>Flygon</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-128px -96px" aria-hidden="true"></span><span>Goodra</span><span class="lv">Lv. 65</span></li><li><span class="ic glyph" aria-hidden="true">?</span><span>???</span><span class="lv">Lv. 65</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="pokemon-league-room-3">
+          <p class="job-where">Level cap 65</p>
+          <h3>Pokemon League, room 3</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle against two trainers</dd></div>
+            <div><dt>Team</dt><dd>Mostly Steel</dd></div>
+            <div><dt>Try</dt><dd>Fighting, Water</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Metagross and Heatran float on Air Balloons until something hits them, so Ground moves miss at first. Heatran soaks up Fire moves. Fighting and Water moves are safer picks.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Ferro</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-192px -256px" aria-hidden="true"></span><span>Tinkaton</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-256px -160px" aria-hidden="true"></span><span>Metagross</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-352px -96px" aria-hidden="true"></span><span>Heatran</span><span class="lv">Lv. 65</span></li></ul><p class="guide-who">Second trainer</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-96px -288px" aria-hidden="true"></span><span>Zacian</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-32px -64px" aria-hidden="true"></span><span>Empoleon</span><span class="lv">Lv. 65</span></li><li><span class="ic glyph" aria-hidden="true">?</span><span>???</span><span class="lv">Lv. 65</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="pokemon-league-room-4">
+          <p class="job-where">Level cap 65</p>
+          <h3>Pokemon League, room 4</h3>
+          <dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Double battle against two trainers</dd></div>
+            <div><dt>Team</dt><dd>Mostly Dragon</dd></div>
+            <div><dt>Try</dt><dd>Rock, Dragon, Fairy</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Baxcalibur hits extremely hard. Dragonite&#x27;s Extreme Speed goes first. Reshiram&#x27;s moves ignore abilities that would normally protect you.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">Cerbero</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-288px 0px" aria-hidden="true"></span><span>Baxcalibur</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-384px -32px" aria-hidden="true"></span><span>Dragonite</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-320px -192px" aria-hidden="true"></span><span>Reshiram</span><span class="lv">Lv. 65</span></li></ul><p class="guide-who">Second trainer</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-96px -128px" aria-hidden="true"></span><span>Hydreigon</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-480px -256px" aria-hidden="true"></span><span>Volcarona</span><span class="lv">Lv. 65</span></li><li><span class="ic glyph" aria-hidden="true">?</span><span>???</span><span class="lv">Lv. 65</span></li></ul></details>
+        </article>
+        <article class="start-card guide-card" id="pokemon-league-champions-room">
+          <p class="job-where">Level cap 65</p>
+          <h3>Pokemon League, Champion&#x27;s room</h3>
+          <p class="guide-what">The Champion</p><dl class="guide-facts">
+            <div><dt>Battle</dt><dd>Single battle</dd></div>
+            <div><dt>Team</dt><dd>Mixed types</dd></div>
+            <div><dt>Try</dt><dd>Ground, Fighting, Fire</dd></div>
+          </dl>
+          <details class="guide-more"><summary>Give me a hint</summary><p>Every Pokemon here covers for another, so plan your switches. Kingambit hits far harder than a normal one. Garganacl&#x27;s Salt Cure keeps hurting you every turn until you switch.</p></details>
+          <details class="guide-more"><summary>Show the team</summary><p class="guide-who">The Champion</p><ul class="guide-team"><li><span class="ic mon" style="background-position:-480px -224px" aria-hidden="true"></span><span>Swampert</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-64px -128px" aria-hidden="true"></span><span>Hydrapple</span><span class="lv">Lv. 65</span></li><li><span class="ic glyph" aria-hidden="true">?</span><span>???</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-480px -64px" aria-hidden="true"></span><span>Gholdengo</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-384px -64px" aria-hidden="true"></span><span>Garganacl</span><span class="lv">Lv. 65</span></li><li><span class="ic mon" style="background-position:-192px -128px" aria-hidden="true"></span><span>Kingambit</span><span class="lv">Lv. 65</span></li></ul></details>
+        </article>
+      </div>
+    </section>
+  </div>
+  <p class="guide-foot">Teams match Fantasma rc Grass v3. Something wrong? Tell us on <a href="https://github.com/BentleySB24/fantasma/issues">GitHub</a>.</p>
+</section>
+</main>
+</body>
+</html>
