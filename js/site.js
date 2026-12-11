@@ -1,4 +1,4 @@
-/* FANTASMA site. Two small jobs: play the trailer in place, and fade sections in on scroll.
+/* FANTASMA site. Three small jobs: play the trailer in place, play short game clips while on screen, and fade sections in on scroll.
    Everything on the page reads and works without this file. */
 (function () {
   'use strict';
@@ -15,8 +15,8 @@
         v.controls = true;
         v.playsInline = true;
         v.preload = 'auto';
-        v.poster = 'assets/img/trailer-poster.jpg';
-        v.setAttribute('aria-label', 'FANTASMA trailer, 75 seconds');
+        v.poster = 'assets/img/trailer-poster.png';
+        v.setAttribute('aria-label', 'FANTASMA trailer, 22 seconds');
         var s = document.createElement('source');
         s.src = link.getAttribute('href');
         s.type = 'video/mp4';
@@ -30,6 +30,20 @@
       if (p && p.catch) { p.catch(function () { /* the controls are on screen; the visitor can press play */ }); }
       v.focus();
     });
+  }
+
+  // Short silent game clips: play while on screen, pause when off. Without JavaScript, or when motion is not
+  // welcome, they keep their controls and wait for a tap.
+  var loops = document.querySelectorAll('video.loop');
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (loops.length && !still && 'IntersectionObserver' in window) {
+    var lo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var v = en.target;
+        if (en.isIntersecting) { var q = v.play(); if (q && q.catch) { q.catch(function () {}); } } else { v.pause(); }
+      });
+    }, { threshold: 0.4 });
+    for (var k = 0; k < loops.length; k++) { loops[k].controls = false; lo.observe(loops[k]); }
   }
 
   // Rise on scroll. Without IntersectionObserver, or when motion is not welcome, everything is simply shown.

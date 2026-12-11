@@ -1,6 +1,6 @@
 {
- "build": "11.66",
- "release": "rc Grass v2",
+ "build": "13.32",
+ "release": "v1.0",
  "statuses": [
   "No listed source",
   "Obtainable",
@@ -10,7 +10,7 @@
  ],
  "pokemon": 1187,
  "moves": 934,
- "items": 542,
+ "items": 543,
  "sigils": 313,
  "areas": 115
 }

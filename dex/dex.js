@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var PAGE = document.body.getAttribute('data-page');
-  var V = '1166f';
+  var V = '1332a';
   var BASE = document.body.getAttribute('data-base') || '../';
   var cache = {};
   function load(name) {

@@ -1,10 +1,10 @@
 {
-  "name": "rc Grass v3",
-  "file": "files/fantasma-part-i-rc-grass-v3.bps",
-  "size": 26288692,
+  "name": "v1.0",
+  "file": "files/fantasma-part-i-v1-0.bps",
+  "size": 24224136,
   "sourceSize": 16777216,
   "sourceCrc": "1F1C08FB",
   "targetSize": 33554432,
-  "targetCrc": "3E241886",
-  "output": "Fantasma Part I rc Grass v3.gba"
+  "targetCrc": "0AC44DC8",
+  "output": "Fantasma Part I v1.0.gba"
 }

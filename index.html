@@ -12,20 +12,21 @@
 <meta property="og:title" content="FANTASMA - Steal abilities. Steal identities. Rob Hoenn.">
 <meta property="og:description" content="FANTASMA is a free Pokemon Emerald villain ROM hack. Play the ghost. Steal any ability and put it on any Pokemon. Full Hoenn story, 100+ sigils, 50+ bosses.">
 <meta property="og:url" content="https://fantasmaromhack.com/">
-<meta property="og:image" content="https://fantasmaromhack.com/assets/img/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="FANTASMA cover art">
+<meta property="og:image" content="https://fantasmaromhack.com/assets/img/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="FANTASMA in purple pixel letters beside a Duskull over a moonlit graveyard">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FANTASMA - Steal abilities. Steal identities. Rob Hoenn.">
 <meta name="twitter:description" content="FANTASMA is a free Pokemon Emerald villain ROM hack. Play the ghost. Steal any ability and put it on any Pokemon. Full Hoenn story, 100+ sigils, 50+ bosses.">
-<meta name="twitter:image" content="https://fantasmaromhack.com/assets/img/og-image.jpg">
+<meta name="twitter:image" content="https://fantasmaromhack.com/assets/img/og-image.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" as="image" type="image/webp" media="(max-aspect-ratio: 5/4)" imagesrcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1080.webp 1080w" imagesizes="100vw">
-<link rel="preload" as="image" type="image/webp" media="(min-aspect-ratio: 5/4)" imagesrcset="assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-2050.webp 2050w" imagesizes="100vw">
-<link rel="stylesheet" href="css/site.css?v=11">
+<link rel="preload" as="image" type="image/webp" media="(max-aspect-ratio: 5/4)" imagesrcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1440.webp 1440w" imagesizes="100vw">
+<link rel="preload" as="image" type="image/webp" media="(min-aspect-ratio: 5/4)" imagesrcset="assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-1920.webp 1920w" imagesizes="100vw">
+<link rel="stylesheet" href="css/site.css?v=12">
 </head>
 <body>
 
@@ -63,16 +64,17 @@
 
 <!-- 1. HERO -->
 <section class="hero" id="play">
-  <!-- The cover art carries the FANTASMA wordmark, so the headline itself is read out but not drawn twice. -->
+  <!-- The pixel title art carries the FANTASMA wordmark, so the headline itself is read out but not drawn twice.
+       Built by tools/build_pixel_art.py from the owner-approved title A masters (NEAREST, whole-number scales). -->
   <h1 class="visually-hidden">FANTASMA</h1>
 
   <div class="hero-media" id="hero-media">
     <picture>
-      <source media="(max-aspect-ratio: 5/4)" type="image/webp" srcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1080.webp 1080w" sizes="100vw">
-      <source media="(max-aspect-ratio: 5/4)" srcset="assets/img/hero-tall-720.jpg 720w, assets/img/hero-tall-1080.jpg 1080w" sizes="100vw">
-      <source type="image/webp" srcset="assets/img/hero-wide-1280.webp 1280w, assets/img/hero-wide-2050.webp 2050w" sizes="100vw">
-      <img src="assets/img/hero-wide-2050.jpg" srcset="assets/img/hero-wide-1280.jpg 1280w, assets/img/hero-wide-2050.jpg 2050w" sizes="100vw"
-           width="2050" height="900" alt="FANTASMA cover art" fetchpriority="high" decoding="async">
+      <source media="(max-aspect-ratio: 5/4)" type="image/webp" srcset="assets/img/hero-tall-720.webp 720w, assets/img/hero-tall-1440.webp 1440w" sizes="100vw" width="1440" height="960">
+      <source media="(max-aspect-ratio: 5/4)" srcset="assets/img/hero-tall-720.png 720w, assets/img/hero-tall-1440.png 1440w" sizes="100vw" width="1440" height="960">
+      <source type="image/webp" srcset="assets/img/hero-wide-1440.webp 1440w, assets/img/hero-wide-1920.webp 1920w" sizes="100vw">
+      <img src="assets/img/hero-wide-1920.png" srcset="assets/img/hero-wide-1440.png 1440w, assets/img/hero-wide-1920.png 1920w" sizes="100vw"
+           width="1920" height="640" alt="FANTASMA in purple pixel letters beside a Duskull over a moonlit graveyard" fetchpriority="high" decoding="async">
     </picture>
     <!-- Without JavaScript this link opens the trailer in the browser's own player. With it, the trailer plays here. -->
     <a class="play" id="play-trailer" href="assets/media/fantasma-trailer.mp4">
@@ -82,7 +84,7 @@
   </div>
 
   <div class="hero-cta">
-    <p class="tagline">Steal abilities. Steal identities. Rob Hoenn.</p>
+    <p class="tagline"><span>Steal abilities.</span> <span>Steal identities.</span> <span>Rob Hoenn.</span></p>
     <p class="supporting">You play the ghost. A free Pokemon Emerald villain ROM hack. Part I, the full Hoenn story, is complete. Part II, Kanto, is in development.</p>
     <p class="actions">
       <a class="button" href="patch/">Patch your game</a>
@@ -90,7 +92,7 @@
       <a class="link" href="https://www.hackdex.app/hack/fantasma">Download on Hackdex</a>
     </p>
     <!-- RELEASE 1 of 3 -->
-    <p class="fine">Latest: <span data-release="name">rc Grass v3</span>, <span data-release="date">Nov 29, 2026</span>. Patches only, no ROMs. Free.</p>
+    <p class="fine">Latest: <span data-release="name">v1.0</span>, <span data-release="date">Dec 11, 2026</span>. Patches only, no ROMs. Free.</p>
   </div>
 </section>
 
@@ -100,39 +102,39 @@
     <h2>Put any ability on any Pokemon.</h2>
     <p class="sub">Defeat trainers, steal their Pokemon abilities as sigils, then put any ability on any Pokemon. Sigils work like nature mints. Enemies have custom abilities too.</p>
   </div>
-  <!-- One combo per screen. Each picture is the game's own summary page, filmed on build 11.66. -->
+  <!-- One step per screen: steal it, put it on, use it. Raw 240x160 frames from the 13.31 release, scaled 4x and 8x (tools/build_v10_shots.py). -->
   <div class="combo">
-    <p class="combo-name reveal"><span class="ability">Huge Power</span> <span class="mon">Slaking</span></p>
+    <p class="combo-name reveal"><span class="ability">Steal</span> <span class="mon">Drizzle</span></p>
     <figure class="shot narrow reveal">
-    <picture>
-      <source type="image/webp" srcset="assets/img/combo-slaking-960.webp 960w, assets/img/combo-slaking-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
-      <img src="assets/img/combo-slaking-960.png" srcset="assets/img/combo-slaking-960.png 960w, assets/img/combo-slaking-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Slaking's summary page in the game, with the ability Huge Power">
-    </picture>
-  </figure>
+      <picture>
+        <source type="image/webp" srcset="assets/img/sigil-reaved-960.webp 960w, assets/img/sigil-reaved-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
+        <img src="assets/img/sigil-reaved-960.png" srcset="assets/img/sigil-reaved-960.png 960w, assets/img/sigil-reaved-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
+             width="1920" height="1280" loading="lazy" decoding="async" alt="REAVED: Drizzle, pulled from a beaten trainer. Summons rain in battle.">
+      </picture>
+    </figure>
   </div>
   <div class="combo">
-    <p class="combo-name reveal"><span class="ability">Volt Absorb</span> <span class="mon">Gyarados</span></p>
+    <p class="combo-name reveal"><span class="ability">Drizzle</span> <span class="mon">Duskull</span></p>
     <figure class="shot narrow reveal">
-    <picture>
-      <source type="image/webp" srcset="assets/img/combo-gyarados-960.webp 960w, assets/img/combo-gyarados-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
-      <img src="assets/img/combo-gyarados-960.png" srcset="assets/img/combo-gyarados-960.png 960w, assets/img/combo-gyarados-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Gyarados's summary page in the game, with the ability Volt Absorb">
-    </picture>
-  </figure>
+      <picture>
+        <source type="image/webp" srcset="assets/img/sigil-build-960.webp 960w, assets/img/sigil-build-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
+        <img src="assets/img/sigil-build-960.png" srcset="assets/img/sigil-build-960.png 960w, assets/img/sigil-build-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
+             width="1920" height="1280" loading="lazy" decoding="async" alt="Duskull's summary card: the Sigil Drizzle over its own ability, Spirit Reaver">
+      </picture>
+    </figure>
   </div>
   <div class="combo">
-    <p class="combo-name reveal"><span class="ability">Sheer Force</span> <span class="mon">Gengar</span></p>
+    <p class="combo-name reveal"><span class="ability">Make it</span> <span class="mon">rain</span></p>
     <figure class="shot narrow reveal">
-    <picture>
-      <source type="image/webp" srcset="assets/img/combo-gengar-960.webp 960w, assets/img/combo-gengar-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
-      <img src="assets/img/combo-gengar-960.png" srcset="assets/img/combo-gengar-960.png 960w, assets/img/combo-gengar-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Gengar's summary page in the game, with the ability Sheer Force">
-    </picture>
-  </figure>
+      <picture>
+        <source type="image/webp" srcset="assets/img/sigil-rain-960.webp 960w, assets/img/sigil-rain-1920.webp 1920w" sizes="(min-width: 900px) 840px, 100vw">
+        <img src="assets/img/sigil-rain-960.png" srcset="assets/img/sigil-rain-960.png 960w, assets/img/sigil-rain-1920.png 1920w" sizes="(min-width: 900px) 840px, 100vw"
+             width="1920" height="1280" loading="lazy" decoding="async" alt="In battle: Duskull's Drizzle made it rain!">
+      </picture>
+    </figure>
   </div>
   <div class="text reveal">
-    <p class="closing">100+ sigils. Any Pokemon. Any ability. What is the most broken combo you can think of?</p>
+    <p class="closing">100+ sigils. Any Pokemon. Any ability. Huge Power Slaking? Volt Absorb Gyarados? What is the most broken combo you can think of?</p>
     <p class="actions"><a class="link" href="builds/">Featured builds</a><a class="link" href="dex/sigils/">See every Sigil in the Don Dex</a></p>
   </div>
 </section>
@@ -141,7 +143,7 @@
 <section class="section alt" id="features">
   <div class="text lead reveal">
     <h2>Play the villain.</h2>
-    <p class="sub">Play as a ghost haunting a darker Hoenn, stealing abilities and identities, and robbing stores. Your starter is the Duskull line.</p>
+    <p class="sub">You are Lorenzo, a ghost haunting a darker Hoenn: steal abilities and identities, and rob the stores. Your starter is the Duskull line.</p>
   </div>
   <div class="pair">
     <p class="statement reveal">Original maps: Lunar Woods, Bellgrave Abbey, and Cellar HQ.</p>
@@ -149,7 +151,7 @@
     <picture>
       <source type="image/webp" srcset="assets/img/lunar-woods-960.webp 960w, assets/img/lunar-woods-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
       <img src="assets/img/lunar-woods-960.png" srcset="assets/img/lunar-woods-960.png 960w, assets/img/lunar-woods-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Lorenzo and Duskull outside a house in Lunar Woods, one of Fantasma's original maps">
+           width="1920" height="1280" loading="lazy" decoding="async" alt="The fountain and moon roof houses of Lunar Woods at night, one of Fantasma's original maps">
     </picture>
   </figure>
   </div>
@@ -159,17 +161,17 @@
     <picture>
       <source type="image/webp" srcset="assets/img/mart-robbery-960.webp 960w, assets/img/mart-robbery-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
       <img src="assets/img/mart-robbery-960.png" srcset="assets/img/mart-robbery-960.png 960w, assets/img/mart-robbery-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Lorenzo at a mart counter. The clerk says: We are open. Even to... whatever you are.">
+           width="1920" height="1280" loading="lazy" decoding="async" alt="Duskull faces the mart clerk and says: Then try to look brave.">
     </picture>
   </figure>
   </div>
   <div class="pair">
-    <p class="statement reveal">8+ disguises. Steal the identities of Leaders like Mira, and watch NPCs react.</p>
+    <p class="statement reveal">8+ disguises. Steal the identities of beaten Leaders like Nero, and watch people react.</p>
     <figure class="shot reveal">
     <picture>
-      <source type="image/webp" srcset="assets/img/miras-identity-960.webp 960w, assets/img/miras-identity-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
-      <img src="assets/img/miras-identity-960.png" srcset="assets/img/miras-identity-960.png 960w, assets/img/miras-identity-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="Lorenzo in Leader Mira's stolen identity. An officer says: Leader Mira. The cordon is for the spirit.">
+      <source type="image/webp" srcset="assets/img/nero-identity-960.webp 960w, assets/img/nero-identity-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
+      <img src="assets/img/nero-identity-960.png" srcset="assets/img/nero-identity-960.png 960w, assets/img/nero-identity-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
+           width="1920" height="1280" loading="lazy" decoding="async" alt="Lorenzo in Leader Nero's stolen identity. An officer says: Leader NERO! Thank goodness you're here!">
     </picture>
   </figure>
   </div>
@@ -179,12 +181,9 @@
     <picture>
       <source type="image/webp" srcset="assets/img/hunter-battle-960.webp 960w, assets/img/hunter-battle-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
       <img src="assets/img/hunter-battle-960.png" srcset="assets/img/hunter-battle-960.png 960w, assets/img/hunter-battle-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="A hunter challenges Lorenzo to a battle on a dark forest road">
+           width="1920" height="1280" loading="lazy" decoding="async" alt="A League hunter scout in an olive uniform ambushes Lorenzo on a forest road at night">
     </picture>
   </figure>
-  </div>
-  <div class="pair">
-    <p class="statement reveal">The protagonist is Lorenzo.</p>
   </div>
 </section>
 
@@ -195,44 +194,36 @@
   </div>
   <figure class="shot reveal">
     <picture>
-      <source type="image/webp" srcset="assets/img/mira-battle-960.webp 960w, assets/img/mira-battle-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
-      <img src="assets/img/mira-battle-960.png" srcset="assets/img/mira-battle-960.png 960w, assets/img/mira-battle-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="1920" height="1280" loading="lazy" decoding="async" alt="A battle begins: You are challenged by Leader Mira">
+      <source type="image/webp" srcset="assets/img/gym-battle-960.webp 960w, assets/img/gym-battle-1920.webp 1920w" sizes="(min-width: 1240px) 1200px, 100vw">
+      <img src="assets/img/gym-battle-960.png" srcset="assets/img/gym-battle-960.png 960w, assets/img/gym-battle-1920.png 1920w" sizes="(min-width: 1240px) 1200px, 100vw"
+           width="1920" height="1280" loading="lazy" decoding="async" alt="Duskull takes on a Geodude on the Rustboro Gym's battle board">
     </picture>
   </figure>
   <ul class="features">
     <li class="reveal"><strong>50+ boss battles</strong> <span>Gym leaders, hunters, and Hoenn's gods after the League, with boss scouting and custom abilities on enemies.</span></li>
     <li class="reveal"><strong>719 Pokemon</strong> <span>Build a team from 719 Pokemon, starting with the Duskull line.</span></li>
     <li class="reveal"><strong>Minimal grind</strong> <span>Cap Candy, EV Ashes, and IV Salts keep the focus on story and battles, not grind.</span></li>
-    <li class="reveal"><strong>Memory Altar</strong> <span>Revisit what you have stolen.</span></li>
-    <li class="reveal"><strong>Golden Grave</strong> <span>The Golden Grave slot machine.</span></li>
-    <li class="reveal"><strong>Unfair and Nuzlocke modes</strong> <span>Finish Part I to unlock Unfair and Nuzlocke modes.</span></li>
+    <li class="reveal"><strong>Memory Altar</strong> <span>Your hideout's TM shop. New shelves open as you win badges, and it teaches tutor moves too.</span></li>
+    <li class="reveal"><strong>Golden Grave</strong> <span>A slot machine you feed with Grave Tokens. Rare Sigils are among the prizes.</span></li>
+    <li class="reveal"><strong>New soundtrack</strong> <span>22 themes and 10 short cues made for Fantasma, played on Emerald's own GBA instruments.</span></li>
+    <li class="reveal"><strong>Standard, Unfair, Nuzlocke</strong> <span>All three open from New Game. Standard lets you use items and switch freely. Unfair adds 2 boss levels, full EVs and smarter AI, with Set mode and no items in trainer battles. Hoenn Remix comes in a later update.</span></li>
     <li class="reveal wide"><strong>Custom menu and tools, and extensive quality of life</strong></li>
   </ul>
 </section>
 
-<!-- 5. HALL OF FAME -->
-<section class="section alt" id="hall-of-fame">
+<!-- 5. THE HEIST (the Hall of Fame photo until v1.0). Real game footage from the 13.31 release, silent, plays only while on screen. -->
+<section class="section alt" id="heist">
   <div class="text reveal">
-    <h2>Hall of Fame</h2>
-    <p class="sub">Happy Thanksgiving. I am thankful for Sheer Force Gengar. Welcome to the Hall of Fame.</p>
+    <h2>Rob it. Then run.</h2>
+    <p class="sub">Clean out a vault, watch your heat climb, and get away from the League's hunters.</p>
   </div>
   <figure class="shot reveal">
-    <picture>
-      <source type="image/webp" srcset="assets/img/hall-of-fame-960.webp 960w, assets/img/hall-of-fame-2007.webp 2007w" sizes="(min-width: 1240px) 1200px, 100vw">
-      <img src="assets/img/hall-of-fame-960.jpg" srcset="assets/img/hall-of-fame-960.jpg 960w, assets/img/hall-of-fame-2007.jpg 2007w" sizes="(min-width: 1240px) 1200px, 100vw"
-           width="2007" height="1352" loading="lazy" decoding="async" alt="Hall of Fame team with stolen sigil abilities">
-    </picture>
-    <figcaption>Hall of Fame: a Fantasma team built on stolen abilities. Water Bubble, Sheer Force, Huge Power, Drought, Rock Head, Levitate.</figcaption>
+    <video class="loop" muted loop playsinline controls preload="none" width="960" height="640" poster="assets/img/heist-poster.png"
+           aria-label="Game footage: the haul from a vault, heat rising, a League scout ambush, then Duskull flies home">
+      <source src="assets/media/heist-loop.mp4" type="video/mp4">
+    </video>
+    <figcaption>Real game footage: the haul, the heat, a League scout ambush, then the flight home.</figcaption>
   </figure>
-  <ul class="abilities" aria-label="The six sigil abilities on this team">
-    <li class="reveal">Water Bubble</li>
-    <li class="reveal">Sheer Force</li>
-    <li class="reveal">Huge Power</li>
-    <li class="reveal">Drought</li>
-    <li class="reveal">Rock Head</li>
-    <li class="reveal">Levitate</li>
-  </ul>
 </section>
 
 <!-- 6. HOW TO PLAY -->
@@ -242,13 +233,13 @@
   </div>
   <ol class="steps">
     <!-- RELEASE 2 of 3 -->
-    <li class="reveal">Download the latest patch, <span data-release="name">rc Grass v3</span>, from GitHub or Hackdex. It is a BPS patch file, not a ROM.</li>
+    <li class="reveal">Download the latest patch, <span data-release="name">v1.0</span>, from GitHub or Hackdex. It is a BPS patch file, not a ROM.</li>
     <li class="reveal">Apply the patch to a clean Pokemon Emerald ROM you already own, using a BPS patcher, or <a href="patch/">patch it right here</a> in your browser.</li>
     <li class="reveal">Play the patched game on a GBA emulator or a handheld.</li>
   </ol>
   <div class="text reveal">
     <p class="note">Patches only, no ROMs. Fantasma does not provide a ROM.</p>
-    <p class="note">First time? <a href="start/">Start here</a> for emulators, saves, difficulty and help. New to patching? The <a href="patch/">patcher</a> does it for you: choose your Emerald ROM and save the finished game. Your ROM is never uploaded. If you get stuck, ask on Instagram at @fantasmaromhack and I will help.</p>
+    <p class="note">First time? <a href="start/">Start here</a> for emulators, saves, difficulty and help. New to patching? The <a href="patch/">patcher</a> does it for you: choose your Emerald ROM and save the finished game. Your ROM is never uploaded. If you get stuck, ask on <a href="https://discord.gg/TY6rjSCEAt">Discord</a> or Instagram at @fantasmaromhack and I will help.</p>
     <p class="actions">
       <a class="button" href="patch/">Patch your game</a>
       <a class="link" href="https://github.com/BentleySB24/fantasma/releases">Download on GitHub</a>
@@ -264,6 +255,7 @@
   </div>
   <ul class="timeline">
     <!-- RELEASE 3 of 3: add the newest entry directly below this line -->
+    <li class="reveal"><strong>v1.0, Dec 11, 2026:</strong> Part I is finished. The full Hoenn story with all 8 Gyms, the Elite Four and the Champion, and the God Hunt after the League. Also new: a GBA soundtrack, pixel art title and battle backgrounds, new summary and battle screens, and Standard, Unfair and Nuzlocke all open from New Game.</li>
     <li class="reveal"><strong>rc Grass v3, Nov 29, 2026:</strong> the Duskull line wears a stolen Sigil on top of Spirit Reaver, easier Acro Bike hops, a fire red Mach Bike and a neon green Acro Bike, and portraits for more speakers.</li>
     <li class="reveal"><strong>rc Grass v2, Nov 24, 2026:</strong> about 2,600 lines of Part I dialogue rewritten by hand, with a second pass to remove machine written phrasing.</li>
     <li class="reveal"><strong>rc Grass, Nov 23, 2026:</strong> latest patch on GitHub and Hackdex at the time.</li>
@@ -274,6 +266,7 @@
     <p class="sub">Part II, Kanto, is in active development.</p>
     <p class="actions">
       <a class="link" href="https://www.instagram.com/fantasmaromhack">Follow @fantasmaromhack on Instagram</a>
+      <a class="link" href="https://discord.gg/TY6rjSCEAt">Join the Discord</a>
     </p>
   </div>
 </section>
@@ -283,9 +276,10 @@
   <div class="text reveal">
     <h2>About the game</h2>
     <p>Fantasma is Italian for ghost. I am Don Duskull, a Pokemon fan since the 90s and a big Gengar fan. I spent six months building, designing, making maps in Porymap, and playtesting Fantasma start to finish.</p>
-    <p>On AI use, plainly: AI tools helped write scripts and most of the code, drafted dialogue I directed and edited, and painted battle backgrounds, menus, and new art. The idea, design, maps, balance, and playtesting are my work, and the dialogue in rc Grass v2 was rewritten by hand. I disclose this because players deserve to know how the game was made.</p>
+    <!-- AI note for v1.0: waiting on the owner's review (same facts as the GitHub README credits and the Hackdex AI form). -->
+    <p>On AI use, plainly: Fantasma is a solo project. The idea, the story's direction, the boss and Sigil design, the maps, the balance, and playtesting start to finish are mine. AI tools wrote most of the code and scripts, drafted dialogue that I directed and edited, and helped make the pixel art (title, battle backgrounds, map tiles, menus and portraits) and the new soundtrack. Community sprites and tiles are credited on GitHub. I disclose this because players deserve to know how the game was made.</p>
     <p class="note">Built on pokeemerald-expansion. Releases are BPS patches, no ROMs.</p>
-    <p class="note">Find Fantasma on <a href="https://www.instagram.com/fantasmaromhack">Instagram @fantasmaromhack</a>, <a href="https://www.youtube.com/watch?v=VedOm_ODreI">Gohan's Tips on YouTube</a>, <a href="https://github.com/BentleySB24/fantasma">GitHub</a>, and <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>.</p>
+    <p class="note">Find Fantasma on <a href="https://discord.gg/TY6rjSCEAt">Discord</a>, <a href="https://www.instagram.com/fantasmaromhack">Instagram @fantasmaromhack</a>, <a href="https://www.youtube.com/watch?v=VedOm_ODreI">Gohan's Tips on YouTube</a>, <a href="https://github.com/BentleySB24/fantasma">GitHub</a>, and <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>.</p>
   </div>
 </section>
 
@@ -299,6 +293,7 @@
     <a href="https://github.com/BentleySB24/fantasma">GitHub</a>
     <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>
     <a href="https://www.instagram.com/fantasmaromhack">Instagram</a>
+    <a href="https://discord.gg/TY6rjSCEAt">Discord</a>
   </p>
 </footer>
 
