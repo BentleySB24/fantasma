@@ -11,11 +11,6 @@ License posture: assets are free to use and edit by default; a few are marked
 "not free to edit" in their folder README and we respect that. Credit to the
 original creator is required for every asset used.
 
-### Battle backgrounds
-Every battle background in the game is an original Fantasma painting, made with
-Gemini at the owner's direction. No community battle-background art ships, so
-none is credited.
-
 ### Character sprites (in use)
 - **spilledpizza** — DP_Scientist overworld sprite, the shared base for the
   Kanto color-coat lab aides.
@@ -60,44 +55,21 @@ Compiled by **SoulfulLex**, who asks that the original spriters be credited.
 - **Kalarie** — the Anime Butch overworld, used for the Rocket Admin.
 
 ## Source: Unbound-style start menu
-The START and Tools menu icons are **Fantasma originals, painted with Gemini at
-the owner's direction**, sampled to a shared 16-colour GBA palette.
-**miriamlefae** and the USM branch authors (framework) are credited; see
-`CREDITS.md`.
+The menu framework credit goes to **miriamlefae** and the USM branch authors;
+see `CREDITS.md`. The icons themselves are Fantasma's own (see below).
 
-## Lorenzo's Ledger statues
+## Fantasma's own art and music
 
-The five League trophies (Aggron, Goodra, Duraludon, Zoroark and Kingambit)
-are Fantasma originals painted with Gemini at the owner's direction.
-The card uses the HQ trophy stone palette; Kingambit's plinth keeps its
-tarnished gold band.
+Fantasma's new art and music were made with AI tools at the owner's
+direction, mostly Gemini (Google) for images and Codex (OpenAI) for music.
+That covers the battle backgrounds, the new map art, the title screen, the
+menu icons, the Trainer Card trophies and pages, the Golden Mine tiles and the
+soundtrack. No third-party art or music is reused in them.
 
-The five Ledger page paintings (gym cabinet, League altar, god reliquary,
-sealed page and ledger front) are also owner-commissioned Gemini art.
-
-## Credits-roll backgrounds and battle boards
-
-The five paintings behind the end-credits text and the Hall of Fame backdrop
-are owner-commissioned Gemini art. Not attributed to a third party.
-
-Every battle board in the game, including the Sky Pillar tower interior, the
-Fantasma Zone, the drowned Kyogre sea temple, the stadium and its six palette
-tints, the location boards and the Golden Mine boards, is an owner-commissioned
-Gemini painting in Fantasma's violet-teal style. No third-party art was reused.
-The owner ruled the paintings moody enough to need no night versions, so the
-tall grass and sand night boards are copies of the day boards.
-
-## Music
-
-Custom Fantasma music and sound (the Fantasma motif and the boot bell) is
-original to this project and was made for Fantasma with AI assistance, with no
-third-party source. All other music is the original Pokémon Emerald soundtrack
-(Game Freak / Nintendo) carried by pokeemerald-expansion.
-
-## Golden Mine tiles
-
-The Golden Mine's deep tiles and its coolant plant pieces (gate pipe, valve
-housing, ice bank, pipe junction) were cut from owner-commissioned Gemini
-(Google) sheets, as was the pushable crate sprite. The mine's floor is Granite
-Cave's own floor from Pokémon Emerald, a Game Freak asset already in the base
-game; no new credit.
+Earlier builds used high-resolution paintings. In v1.0 the title screen
+and battle backgrounds are redrawn as GBA pixel art, and a few late-game
+screens (the credits roll and the Hall of Fame among them) are still
+paintings. Emerald's music is replaced by Music V2: an original soundtrack of
+22 looping themes and 10 short cues, played on Emerald's own GBA instrument
+samples, plus the Fantasma boot bell. The Golden Mine floor is Granite Cave's
+floor from Pokémon Emerald.

@@ -19,7 +19,7 @@
 - Both via [Team Aqua's Asset Repo](https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo).
 
 **Music**
-- Original Pokémon Emerald soundtrack. The Fantasma theme and boot bell are new to this hack.
+- Music V2, Fantasma's original GBA soundtrack: 22 looping themes and 10 short cues on Emerald's own GBA instrument samples, plus the Fantasma boot bell. Made with AI tools at the owner's direction (see ASSET_CREDITS.md).
 
 Full credits: [CREDITS.md](https://github.com/BentleySB24/fantasma/blob/main/CREDITS.md) and [ASSET_CREDITS.md](https://github.com/BentleySB24/fantasma/blob/main/ASSET_CREDITS.md).
 

@@ -1,12 +1,16 @@
-# Fantasma: Steal Pokémon Abilities. Wear Their Faces.
+![Fantasma](media/banner_pixel.png)
+
+# Fantasma: Steal Pokémon Abilities. Steal Their Identities.
 
 Play as a ghost that haunts a darker Hoenn. Steal abilities, identities and rob stores. Be the villain.
 
 A Pokémon Emerald ROM hack built on [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion).
 
-![Lorenzo faces Leader Mira](media/01_mira_battle.png)
+![Beat a trainer, reave their Drizzle, stitch it into Duskull, make it rain](media/03_drizzle_steal.gif)
 
-**[Download on Hackdex (rc Grass v3)](https://www.hackdex.app/hack/fantasma)** · [Report a bug](https://github.com/BentleySB24/fantasma/issues/new/choose) · [Leave playtest feedback](https://github.com/BentleySB24/fantasma/issues/new?template=playtest_feedback.md) · [Manual patch](https://github.com/BentleySB24/fantasma/releases/latest) · [Discord](https://discord.gg/bBf88ea3tw)
+**Fantasma v1.0 (Part I: Hoenn)** is out: the full Hoenn story, start to finish.
+
+**[Patch in your browser at fantasmaromhack.com](https://fantasmaromhack.com/patch/)** · [Download on Hackdex](https://www.hackdex.app/hack/fantasma) · [Manual BPS patch](https://github.com/BentleySB24/fantasma/releases/latest) · [Report a bug](https://github.com/BentleySB24/fantasma/issues/new/choose) · [Leave playtest feedback](https://github.com/BentleySB24/fantasma/issues/new?template=playtest_feedback.md) · [Discord](https://discord.gg/TY6rjSCEAt)
 
 This repository hosts release patches and bug reports. It contains no ROMs and no game data.
 
@@ -25,36 +29,46 @@ I've played Pokemon since the 90's and have always had an idea for a rom hack bu
 - 8+ disguises: play as the ghost and steal identities as you move through the gym ranks
 - Wanted system, think GTA. The more evil stuff you do the more the heat rises and hunters come to ambush you!
 - Golden Grave - in game slot machine that gives out items, mints and some special sigils you can't get anywhere else. The hotter your heat, the better the odds.
-- Custom menu with modern graphics and a Tools section: Venom Cup (pre-poison your mons), Grave Dial (edit the time), Spirit Sight (reveals hidden Pokémon and secrets)
-- Tons of QoL: Life Flask party heal, improved fly, sneak, portable PC, Phantom Charm (a repel or lure that never runs out), speed controls, Litwick Candle (auto-Flash), Type Chart item, move relearning anywhere, boss scouting before big fights. Plus a dozen smaller things you'll notice.
+- Custom dark menu with modern graphics and tools: Venom Cup (pre-poison your mons), Grave Dial (edit the time), Spirit Sight (reveals hidden Pokémon and secrets)
+- New soundtrack: 22 looping themes and 10 short cues made for Fantasma, played on Emerald's own GBA instruments
+- Tons of QoL: Life Flask party heal, on-screen Heat and Flask gauge, improved fly, sneak, portable PC, Phantom Charm (a repel or lure that never runs out), speed controls, two registered key items, Litwick Candle (auto-Flash), Type Chart item, move relearning anywhere, boss scouting before big fights. Plus a dozen smaller things you'll notice.
 
 | | |
 |---|---|
-| ![Huge Power Slaking](media/02_huge_power_slaking.png) | ![Sigils in the bag](media/16_sigils_in_the_bag.gif) |
-| ![Golden Grave](media/11_golden_grave.gif) | ![Fly map](media/10_fly_map.gif) |
-| ![Trainer card](media/15_trainer_card.gif) | ![Hall of Fame](media/14_hall_of_fame.gif) |
+| ![Duskull's summary card with the stolen SIGIL Drizzle over Spirit Reaver](media/02_stolen_sigil_summary.png) | ![A beaten Leader turns to stone and Duskull takes the identity](media/04_identity_theft.gif) |
+| ![Lunar Woods at night](media/06_lunar_woods_night.png) | ![Duskull robs the Oldale Mart](media/07_mart_robbery.png) |
+| ![A League hunter scout ambushes you on the road](media/05_wanted_ambush.png) | ![Battle moves with type effectiveness tags](media/08_battle_hud_moves.png) |
+| ![The Fly map with the Duskull cursor](media/09_fly_map_pixel.png) | ![The New Game screen: Standard, Unfair, Remix locked, Nuzlocke rules](media/10_mode_picker_v10.png) |
 
-Part I is the full Hoenn story. Finish it and Unfair and Nuzlocke unlock for your next run. Part II (Kanto) is in active development.
+## Modes
+
+Pick on the New Game screen. All of them are open from the start:
+
+- **Standard**: Shift or Set, and Bag items allowed. An easy early game that opens wide after Gym 6.
+- **Unfair**: +2 boss levels, full EVs and smart AI, Set mode locked, no Bag items in trainer fights.
+- **Nuzlocke rules**: a switch on the same screen, with either mode.
+
+v1.0 is Part I, the full Hoenn story through the League and the God Hunt after it. **Hoenn Remix** and **Part II (Kanto)** come in later updates.
 
 ## How to play
 
-**Recommended:** get it from the [Hackdex page](https://www.hackdex.app/hack/fantasma) and follow the steps there. You need a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge.
+**Recommended:** patch it in your browser at [fantasmaromhack.com/patch](https://fantasmaromhack.com/patch/). Pick your Emerald file and it checks it, patches it on your own device and hands you the game. You need a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge. The [Hackdex page](https://www.hackdex.app/hack/fantasma) works too.
 
 **Manual patching**, if you prefer your own patcher:
 
-1. Download **Fantasma Part I rc Grass.zip** from the [latest release](https://github.com/BentleySB24/fantasma/releases/latest).
+1. Download **Fantasma Part I v1.0.zip** from the [latest release](https://github.com/BentleySB24/fantasma/releases/latest).
 2. Patch a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge:
    - size 16,777,216 bytes, CRC32 `1F1C08FB`, SHA-1 `f3ae088181bf583e55daf962a92bb46f4f1d07b7`
    - use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), Floating IPS, or any BPS patcher.
-3. A correctly patched game is 33,554,432 bytes, CRC32 `3E241886`, SHA-1 `2f409167535945d74653424c1d7ec67862cf32f3`.
+3. A correctly patched game is 33,554,432 bytes, CRC32 `0AC44DC8`, SHA-1 `c23a66b6d4e4d5c3fd1d0300aad177f2392242d7`.
 
 Play on **mGBA** (tested). If your emulator asks for a save type, choose **Flash 128K**.
 
-Start a NEW GAME, save with the in-game SAVE option, and keep your save file for future versions. If you get stuck, START > GUIDE has a recap and an UNSTUCK option.
+Start a NEW GAME, save with the in-game SAVE option, and keep your save file for future versions. Coming from an older build? Keep your save and choose CONTINUE. If you get stuck, START > GUIDE has a recap and an UNSTUCK option.
 
 ## Reporting bugs
 
-[Open an issue](https://github.com/BentleySB24/fantasma/issues/new/choose) with the version (rc Grass v3), your emulator and device, where you were and what you were doing, and a screenshot if you can.
+[Open an issue](https://github.com/BentleySB24/fantasma/issues/new/choose) with the version (v1.0), your emulator and device, where you were and what you were doing, and a screenshot if you can.
 
 ## Playtest feedback
 
@@ -62,7 +76,7 @@ Played it? [Leave playtest feedback](https://github.com/BentleySB24/fantasma/iss
 
 ## Credits
 
-Fantasma is a one-person project. The concept, the design, the story direction, the balance and every call on what goes in are mine. I built the new maps myself in Porymap, and I've playtested every build start to finish. I built it with AI tools: they wrote the scripts and most of the code, drafted dialogue that I directed and edited, and painted the battle backgrounds, menus and other new art.
+Fantasma is a one-person project. The concept, the design, the story direction, the balance and every call on what goes in are mine. I built the new maps myself in Porymap, and I've playtested every build start to finish. I built it with AI tools. They wrote most of the code and scripts, drafted dialogue that I directed and edited, and helped make the pixel art (title, battle backgrounds, map tiles, menus and portraits) and the soundtrack. Earlier builds used high-res paintings; for v1.0 the title screen and battle backgrounds were redrawn as GBA pixel art, and Emerald's music was replaced by Music V2, an original soundtrack of 22 themes and 10 cues on Emerald's own GBA instruments.
 
 Built on pokeemerald-expansion by Rom Hacking Hideout, with sprites by the Platinum OW/Trainer Sprite Pack team (spilledpizza and others), Kalarie, hyo, merrp and aarant, and tiles by LeoB and Roger Wrightshoe. Full credits: [CREDITS.md](CREDITS.md) and [ASSET_CREDITS.md](ASSET_CREDITS.md). Thank you to everyone listed there.
 
