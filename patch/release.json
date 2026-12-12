@@ -1,10 +1,10 @@
 {
   "name": "v1.0",
   "file": "files/fantasma-part-i-v1-0.bps",
-  "size": 24224136,
+  "size": 24223362,
   "sourceSize": 16777216,
   "sourceCrc": "1F1C08FB",
   "targetSize": 33554432,
-  "targetCrc": "0AC44DC8",
+  "targetCrc": "7F3C0DCC",
   "output": "Fantasma Part I v1.0.gba"
 }
