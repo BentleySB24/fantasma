@@ -8,7 +8,7 @@ A Pokémon Emerald ROM hack built on [pokeemerald-expansion](https://github.com/
 
 ![Beat a trainer, reave their Drizzle, stitch it into Duskull, make it rain](media/03_drizzle_steal.gif)
 
-**Fantasma v1.0 (Part I: Hoenn)** is out: the full Hoenn story, start to finish.
+**Fantasma v1.1 (Part I: Hoenn)** is out: the full Hoenn story, start to finish.
 
 **[Patch in your browser at fantasmaromhack.com](https://fantasmaromhack.com/patch/)** · [Download on Hackdex](https://www.hackdex.app/hack/fantasma) · [Manual BPS patch](https://github.com/BentleySB24/fantasma/releases/latest) · [Report a bug](https://github.com/BentleySB24/fantasma/issues/new/choose) · [Leave playtest feedback](https://github.com/BentleySB24/fantasma/issues/new?template=playtest_feedback.md) · [Discord](https://discord.gg/TY6rjSCEAt)
 
@@ -48,7 +48,7 @@ Pick on the New Game screen. All of them are open from the start:
 - **Unfair**: +2 boss levels, full EVs and smart AI, Set mode locked, no Bag items in trainer fights.
 - **Nuzlocke rules**: a switch on the same screen, with either mode.
 
-v1.0 is Part I, the full Hoenn story through the League and the God Hunt after it. **Hoenn Remix** and **Part II (Kanto)** come in later updates.
+v1.1 is Part I, the full Hoenn story through the League and the God Hunt after it. **Hoenn Remix** and **Part II (Kanto)** come in later updates.
 
 ## How to play
 
@@ -56,11 +56,11 @@ v1.0 is Part I, the full Hoenn story through the League and the God Hunt after i
 
 **Manual patching**, if you prefer your own patcher:
 
-1. Download **Fantasma Part I v1.0.zip** from the [latest release](https://github.com/BentleySB24/fantasma/releases/latest).
+1. Download **Fantasma Part I v1.1.zip** from the [latest release](https://github.com/BentleySB24/fantasma/releases/latest).
 2. Patch a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge:
    - size 16,777,216 bytes, CRC32 `1F1C08FB`, SHA-1 `f3ae088181bf583e55daf962a92bb46f4f1d07b7`
    - use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), Floating IPS, or any BPS patcher.
-3. A correctly patched game is 33,554,432 bytes, CRC32 `260D3BE8`, SHA-1 `5f55e42f4d338a4f2b38d5fe2ccc21a0a61fe4be`.
+3. A correctly patched game is 33,554,432 bytes, CRC32 `2807FED3`, SHA-1 `71cfb2646a2c5f80b4e91e862fee9d6e51ee1526`.
 
 Play on **mGBA** (tested). If your emulator asks for a save type, choose **Flash 128K**.
 
@@ -68,7 +68,7 @@ Start a NEW GAME, save with the in-game SAVE option, and keep your save file for
 
 ## Reporting bugs
 
-[Open an issue](https://github.com/BentleySB24/fantasma/issues/new/choose) with the version (v1.0), your emulator and device, where you were and what you were doing, and a screenshot if you can.
+[Open an issue](https://github.com/BentleySB24/fantasma/issues/new/choose) with the version (v1.1), your emulator and device, where you were and what you were doing, and a screenshot if you can.
 
 ## Playtest feedback
 
