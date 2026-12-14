@@ -60,7 +60,7 @@ v1.1 is Part I, the full Hoenn story through the League and the God Hunt after i
 2. Patch a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge:
    - size 16,777,216 bytes, CRC32 `1F1C08FB`, SHA-1 `f3ae088181bf583e55daf962a92bb46f4f1d07b7`
    - use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), Floating IPS, or any BPS patcher.
-3. A correctly patched game is 33,554,432 bytes, CRC32 `0FC4A71F`, SHA-1 `775926531be00b54917a27dc8563e7579c3e5166`.
+3. A correctly patched game is 33,554,432 bytes, CRC32 `F7F9ABA0`, SHA-1 `778730a8370faf1a4195cffd658633a370e34ee5`.
 
 Play on **mGBA** (tested). If your emulator asks for a save type, choose **Flash 128K**.
 
