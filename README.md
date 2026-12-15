@@ -28,6 +28,7 @@ I've played Pokemon since the 90's and have always had an idea for a rom hack bu
 - Memory Altar: learn level up, TM, egg and move tutor moves all in one place
 - 8+ disguises: play as the ghost and steal identities as you move through the gym ranks
 - Wanted system, think GTA. The more evil stuff you do the more the heat rises and hunters come to ambush you!
+- Big Game: steal a rare Pokemon right from beside its trainer. A stolen Pokemon wears the outlaw mark, a crimson trim and a burglar's mask, on its battle, party and summary cards.
 - Golden Grave - in game slot machine that gives out items, mints and some special sigils you can't get anywhere else. The hotter your heat, the better the odds.
 - Custom dark menu with modern graphics and tools: Venom Cup (pre-poison your mons), Grave Dial (edit the time), Spirit Sight (reveals hidden Pokémon and secrets)
 - New soundtrack: 22 looping themes and 10 short cues made for Fantasma, played on Emerald's own GBA instruments
@@ -60,7 +61,7 @@ v1.1 is Part I, the full Hoenn story through the League and the God Hunt after i
 2. Patch a clean **Pokémon Emerald (USA/Europe)** ROM dumped from your own cartridge:
    - size 16,777,216 bytes, CRC32 `1F1C08FB`, SHA-1 `f3ae088181bf583e55daf962a92bb46f4f1d07b7`
    - use [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/), Floating IPS, or any BPS patcher.
-3. A correctly patched game is 33,554,432 bytes, CRC32 `2B867445`, SHA-1 `5b930c9eb1dddce41c65c50fa6c87e34274a6154`.
+3. A correctly patched game is 33,554,432 bytes, CRC32 `1CF4A54D`, SHA-1 `7af65153f0bbfdc183ae19d16fd5e645bd70ac86`.
 
 Play on **mGBA** (tested). If your emulator asks for a save type, choose **Flash 128K**.
 
