@@ -6,7 +6,25 @@
   var $ = function (id) { return document.getElementById(id); };
   var input = $('rom'), choose = $('choose'), save = $('save'), msg = $('msg'), bar = $('progress'),
     check = $('check'), box = $('box');
-  var rel = null, patchBytes = null, busy = false, saveUrl = null;
+  var rel = null, patchBytes = null, busy = false, saveUrl = null, lastGame = null;
+  var share = $('share'), inapp = $('inapp');
+  // Facebook, Instagram, Messenger and LINE open links in their own browser, which often ignores a
+  // download link. There the page says how to open it in Safari or Chrome, and saves through the
+  // share sheet when the phone offers one.
+  var inApp = /FBAN|FBAV|Instagram|FB_IAB|Messenger|Line\//i.test(navigator.userAgent || '');
+  function canShareFiles() {
+    try {
+      return !!(navigator.share && navigator.canShare && typeof File === 'function'
+        && navigator.canShare({ files: [new File([new Uint8Array(1)], 'test.gba', { type: 'application/octet-stream' })] }));
+    } catch (e) { return false; }
+  }
+  function shareGame() {
+    if (!lastGame) return Promise.resolve(false);
+    var f = new File([lastGame], rel.output, { type: 'application/octet-stream' });
+    return navigator.share({ files: [f], title: rel.output }).then(function () { return true; }, function (e) {
+      return !!(e && e.name === 'AbortError'); // the player closed the sheet: not a failure
+    });
+  }
 
   function say(text, kind) {
     msg.textContent = text;
@@ -19,6 +37,7 @@
 
   var WRONG = {
     zip: function () { return 'That is a zip file. Open it first, then choose the .gba file inside.'; },
+    'bps-file': function () { return 'That is the Fantasma .bps patch file. Choose your clean Pokemon Emerald .gba (or .zip) ROM instead. This page downloads the patch for you.'; },
     archive: function () { return 'That is a packed file (.7z or .rar). Unpack it first, then choose the .gba file inside.'; },
     'not-gba': function () { return 'That does not look like a GBA game. Choose your Pokemon Emerald .gba file.'; },
     'other-game': function (r) { return 'That is ' + r.game + '. Fantasma needs Pokemon Emerald.'; },
@@ -30,6 +49,8 @@
 
   function reset() {
     save.hidden = true;
+    if (share) share.hidden = true;
+    lastGame = null;
     check.hidden = true;
     bar.hidden = true;
     if (saveUrl) { URL.revokeObjectURL(saveUrl); saveUrl = null; }
@@ -40,7 +61,9 @@
     if (patchBytes) return Promise.resolve(patchBytes);
     bar.hidden = false; bar.value = 0;
     say('Downloading the patch, 0 of ' + mb(rel.size) + ' MB.');
-    return fetch(rel.file).then(function (res) {
+    // The patch keeps one file name across updates, so ask for this release's copy by its checksum:
+    // no browser, in-app browser or CDN can pair a newer release.json with an older cached patch.
+    return fetch(rel.file + '?v=' + encodeURIComponent(rel.targetCrcHex || rel.size), { cache: 'no-cache' }).then(function (res) {
       if (!res.ok) throw new Error('http ' + res.status);
       if (!res.body || !res.body.getReader) return res.arrayBuffer().then(function (b) { return new Uint8Array(b); });
       var reader = res.body.getReader(), parts = [], got = 0;
@@ -74,8 +97,15 @@
     var rom;
     file.arrayBuffer().then(function (buf) {
       rom = new Uint8Array(buf);
-      return later(function () { return B.checkRom(rom, rel); });
+      if (rom[0] !== 0x50 || rom[1] !== 0x4B) return null;
+      say('Opening the zip.');
+      return B.unzipRom(rom);
     }, function () { throw { mine: 'That file could not be opened. Try choosing it again.' }; })
+      .then(function (z) {
+        if (z && !z.ok) return { ok: false, code: z.code };
+        if (z) rom = z.rom;
+        return later(function () { return B.checkRom(rom, rel); });
+      })
       .then(function (r) {
         if (!r.ok) throw { mine: WRONG[r.code](r) };
         step('st-rom', 'done'); step('st-patch', 'now');
@@ -93,6 +123,8 @@
         save.href = saveUrl;
         save.download = rel.output;
         save.hidden = false;
+        lastGame = game;
+        if (share && canShareFiles()) share.hidden = false;
         choose.textContent = 'Patch another ROM';
         choose.classList.add('quiet');
         $('drop-hint').hidden = true;
@@ -112,6 +144,12 @@
   }
 
   choose.addEventListener('click', function () { input.click(); });
+  if (inapp && inApp) inapp.hidden = false;
+  if (share) share.addEventListener('click', function (e) { e.preventDefault(); shareGame(); });
+  // In an in-app browser a download link may do nothing: use the share sheet there when it can take a file.
+  save.addEventListener('click', function (e) {
+    if (inApp && lastGame && canShareFiles()) { e.preventDefault(); shareGame(); }
+  });
   input.addEventListener('change', function () { if (input.files[0]) run(input.files[0]); });
 
   // Desktop: drop the file on the box.
@@ -129,8 +167,9 @@
     });
   }
 
-  fetch('release.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
+  fetch('release.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
     rel = j;
+    rel.targetCrcHex = j.targetCrc;
     rel.sourceCrc = parseInt(j.sourceCrc, 16);
     rel.targetCrc = parseInt(j.targetCrc, 16);
     $('rel-name').textContent = j.name;

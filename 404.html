@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found - FANTASMA</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b12">
+<script>
+/* GitHub Pages serves this page for any path it has no file for, at any depth, so every URL here is
+   root-relative. A link that only differs by case, an old /fantasma/ prefix, a common guess (/patcher,
+   /download) or trailing punctuation a chat app glued on (/patch/), /patch/.) goes straight to the page. */
+(function () {
+  var path = location.pathname;
+  try { path = decodeURIComponent(path); } catch (e) {}
+  path = path.replace(/[).,;:!?'"\]>]+$/, '').toLowerCase();
+  path = path.replace(/^\/fantasma(?=\/|$)/, '');
+  path = path.replace(/\/index\.html?$/, '/').replace(/\.html?$/, '').replace(/\/+$/, '');
+  if (path === '') path = '/';
+  var pages = {
+    '/': '/',
+    '/patch': '/patch/', '/patcher': '/patch/', '/download': '/patch/', '/downloads': '/patch/', '/play': '/patch/', '/rom': '/patch/',
+    '/start': '/start/', '/help': '/start/', '/faq': '/start/', '/install': '/start/',
+    '/guide': '/guide/', '/bosses': '/guide/', '/walkthrough': '/guide/',
+    '/jobs': '/jobs/', '/quests': '/jobs/', '/sidequests': '/jobs/',
+    '/builds': '/builds/',
+    '/caps': '/caps/', '/levels': '/caps/', '/levelcaps': '/caps/',
+    '/dex': '/dex/pokemon/', '/dondex': '/dex/pokemon/', '/pokedex': '/dex/pokemon/', '/dex/pokemon': '/dex/pokemon/',
+    '/dex/sigils': '/dex/sigils/', '/sigils': '/dex/sigils/',
+    '/dex/moves': '/dex/moves/', '/moves': '/dex/moves/',
+    '/dex/items': '/dex/items/', '/items': '/dex/items/',
+    '/dex/dexnav': '/dex/dexnav/', '/dexnav': '/dex/dexnav/', '/encounters': '/dex/dexnav/'
+  };
+  var target = pages[path];
+  if (target && target !== location.pathname) location.replace(target + location.search + location.hash);
+})();
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css?v=13">
+</head>
+<body class="patch-page">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="FANTASMA home">FANTASMA</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="/#play">Play</a>
+    <a href="/#sigils">Sigils</a>
+    <a href="/#features">Features</a>
+    <a href="/start/">Start here</a>
+    <a href="/#updates">Updates</a>
+    <a href="/builds/">Builds</a>
+    <a href="/guide/">Battle guide</a>
+    <a href="/dex/pokemon/">Don Dex</a>
+  </nav>
+  <span class="header-links">
+    <a class="header-dex" href="/dex/pokemon/">Don Dex</a>
+    <a class="header-download" href="https://github.com/BentleySB24/fantasma/releases">Download</a>
+  </span>
+</header>
+
+<main id="main">
+<section class="section lost">
+  <div class="text">
+    <p class="patch-kicker">Wrong turn</p>
+    <h1>That link didn't match a page, but Fantasma is right here.</h1>
+    <p class="sub">Patch your Pokemon Emerald in your browser, or start from the home page.</p>
+    <p class="actions">
+      <a class="button" href="/patch/">Patch your game</a>
+      <a class="link" href="/">Go to home page</a>
+      <a class="link" href="/start/">Start here guide</a>
+      <a class="link" href="https://github.com/BentleySB24/fantasma/releases/latest">Download patch on GitHub</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>FANTASMA, a free fan made Pokemon Emerald ROM hack by Don Duskull. Not affiliated with Nintendo, Game Freak, or The Pokemon Company. Patches only, no ROMs.</p>
+  <p class="footer-links">
+    <a href="/">Home</a>
+    <a href="https://github.com/BentleySB24/fantasma">GitHub</a>
+    <a href="https://www.hackdex.app/hack/fantasma">Hackdex</a>
+    <a href="https://www.instagram.com/fantasmaromhack">Instagram</a>
+    <a href="https://discord.gg/TY6rjSCEAt">Discord</a>
+  </p>
+</footer>
+</body>
+</html>

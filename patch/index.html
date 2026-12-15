@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon-16.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="../css/site.css?v=12">
+<link rel="stylesheet" href="../css/site.css?v=13">
 </head>
 <body class="patch-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -49,14 +49,16 @@
   </div>
 
   <div class="patch-box" id="box">
+    <p class="patch-inapp" id="inapp" hidden>You opened this inside Facebook's browser, which can block downloads. If saving doesn't start, tap &bull;&bull;&bull; in the corner and choose Open in external browser (Safari or Chrome).</p>
     <ol class="patch-steps">
-      <li id="st-rom" data-state="now"><span class="n" aria-hidden="true">1</span><span><strong>Choose your Pokemon Emerald.</strong> The English (USA/Europe) version, a .gba file.</span></li>
+      <li id="st-rom" data-state="now"><span class="n" aria-hidden="true">1</span><span><strong>Choose your Pokemon Emerald.</strong> The English (USA/Europe) version, a .gba file or the .zip it came in.</span></li>
       <li id="st-patch" data-state="later"><span class="n" aria-hidden="true">2</span><span><strong>Patch it.</strong> The patch downloads (<span id="rel-size">24</span> MB) and the result is checked.</span></li>
       <li id="st-save" data-state="later"><span class="n" aria-hidden="true">3</span><span><strong>Save your game</strong> and open it in your emulator.</span></li>
     </ol>
     <input type="file" id="rom" class="visually-hidden" tabindex="-1" aria-hidden="true">
     <p class="actions">
       <a class="button" id="save" hidden>Save your game</a>
+      <a class="link" id="share" href="#" hidden>Share / Open in Delta</a>
       <button class="button" id="choose" type="button" disabled>Choose your Emerald ROM</button>
     </p>
     <p class="patch-drop fine" id="drop-hint" hidden>Or drop the file here.</p>
@@ -88,7 +90,7 @@
     <a href="https://discord.gg/TY6rjSCEAt">Discord</a>
   </p>
 </footer>
-<script src="bps.js?v=1"></script>
-<script src="patch.js?v=2"></script>
+<script src="bps.js?v=3"></script>
+<script src="patch.js?v=4"></script>
 </body>
 </html>

@@ -308,6 +308,13 @@ h2 { font-size: clamp(28px, 7.6vw, 32px); line-height: 1.12; }
 .patch-box button.button.quiet { background: none; color: var(--accent); padding-left: 8px; padding-right: 8px; }
 .patch-box button.button.quiet:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 .patch-box [hidden] { display: none !important; }
+.patch-inapp {
+  margin: 0; padding: 12px 14px; border: 1px solid var(--accent); border-radius: 12px;
+  color: var(--text); font-size: 15px; line-height: 1.45;
+}
+/* 404.html: the recovery page */
+.lost { text-align: center; }
+.lost .actions { justify-content: center; flex-wrap: wrap; }
 
 /* ---------- Featured builds page (builds/), written by tools/builds/make_builds.py ---------- */
 .builds { padding-top: calc(var(--header-h) + 56px); }
