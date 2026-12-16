@@ -89,6 +89,23 @@
     });
   }
 
+  // Count each finished game (not page visits) on Abacus, a free counter with no account. Totals:
+  //   https://abacus.jasoncameron.dev/get/fantasmaromhack/patched        (every release)
+  //   https://abacus.jasoncameron.dev/get/fantasmaromhack/patched-v1-1   (one release, from release.json)
+  // Only the live site counts, once per page load. A failed count never touches the patching.
+  var counted = false;
+  function countPatch() {
+    if (counted || !/(^|\.)fantasmaromhack\.com$/.test(location.hostname)) return;
+    counted = true;
+    var key = 'patched-' + String(rel.name).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    ['patched', key].forEach(function (k) {
+      try {
+        fetch('https://abacus.jasoncameron.dev/hit/fantasmaromhack/' + k, { mode: 'no-cors', keepalive: true })
+          .catch(function () {});
+      } catch (e) {}
+    });
+  }
+
   function run(file) {
     if (busy || !rel) return;
     busy = true; choose.disabled = true;
@@ -124,6 +141,7 @@
         save.download = rel.output;
         save.hidden = false;
         lastGame = game;
+        countPatch();
         if (share && canShareFiles()) share.hidden = false;
         choose.textContent = 'Patch another ROM';
         choose.classList.add('quiet');
